@@ -1,0 +1,187 @@
+{
+ "id": "029-vuelo-retraso",
+ "titulo_corto": "Vuelo con 3 h de retraso: hasta 600 €",
+ "fuente": "Your Europe (Comisión Europea), derechos de los pasajeros aéreos, Reglamento (CE) 261/2004",
+ "entrada_ya": true,
+ "escenas": [
+  {
+   "tipo": "grande",
+   "voz": "Seiscientos euros por llegar tres horas tarde.",
+   "p": {
+    "texto": "600 €",
+    "sub": "por llegar [3 h] tarde",
+    "color": "acento",
+    "cara": "o"
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Si tu vuelo llega con retraso, la aerolínea te puede deber dinero. Y no es un vale.",
+   "p": {
+    "intro": "Por pasajero, hasta:",
+    "hasta": 600,
+    "sufijo": " €",
+    "pie": "dinero, no un vale",
+    "icono": "pila",
+    "cara": "sonrisa"
+   },
+   "enfasis": [
+    "vale"
+   ]
+  },
+  {
+   "tipo": "linea",
+   "voz": "Lo dice una norma europea: el Reglamento doscientos sesenta y uno de dos mil cuatro.",
+   "p": {
+    "titulo": "La norma",
+    "puntos": [
+     "Vuelo en la UE",
+     "Llegas 3 h tarde",
+     "[Compensación]"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "barras",
+   "voz": "Hasta mil quinientos kilómetros, doscientos cincuenta euros. Hasta tres mil quinientos, cuatrocientos. Más lejos, seiscientos.",
+   "p": {
+    "titulo": "Según la distancia",
+    "sub": "retraso de 3 h o más al llegar",
+    "datos": [
+     [
+      "≤1.500 km",
+      250
+     ],
+     [
+      "≤3.500 km",
+      400
+     ],
+     [
+      ">3.500 km",
+      600
+     ]
+    ],
+    "resaltar": [
+     ">3.500 km"
+    ],
+    "fmt": "# €",
+    "dec": 0,
+    "escala": 0.62,
+    "fs": 40,
+    "fsv": 38
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Madrid Barcelona, con cuatro horas de retraso?",
+   "p": {
+    "texto": "¿Madrid–Barcelona, [4 h] tarde?",
+    "mano": "billete"
+   }
+  },
+  {
+   "tipo": "iconos",
+   "voz": "Son unos quinientos kilómetros: doscientos cincuenta euros. Cinco billetes de cincuenta.",
+   "p": {
+    "texto": "[250 €] = 5 billetes",
+    "n": 5,
+    "icono": "billete",
+    "cols": 5
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "Y si viaja una familia de cuatro, a más de tres mil quinientos kilómetros: dos mil cuatrocientos euros.",
+   "p": {
+    "titulo": "FAMILIA DE 4",
+    "filas": [
+     [
+      "Pasajero 1",
+      "600 €"
+     ],
+     [
+      "Pasajero 2",
+      "600 €"
+     ],
+     [
+      "Pasajero 3",
+      "600 €"
+     ],
+     [
+      "Pasajero 4",
+      "600 €"
+     ]
+    ],
+    "total": [
+     "Total",
+     "2.400 €"
+    ],
+    "top": 400
+   }
+  },
+  {
+   "tipo": "lista",
+   "voz": "Pero si la causa es extraordinaria, como una tormenta o el control aéreo, no hay compensación.",
+   "p": {
+    "items": [
+     "Mal tiempo",
+     "Control aéreo",
+     "Riesgo de seguridad"
+    ],
+    "icono": "pila"
+   },
+   "enfasis": [
+    "extraordinaria"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Fíjate: una avería habitual del avión no es excepción. Ni la huelga de su propio personal.",
+   "p": {
+    "texto": "Avería o huelga propia: [sí pagan]"
+   }
+  },
+  {
+   "tipo": "comparar",
+   "voz": "En vuelos muy largos, con un retraso de tres a cuatro horas, puede bajar a trescientos.",
+   "p": {
+    "a": {
+     "etiqueta": "4 h o más",
+     "valor": "600 €",
+     "num": 600
+    },
+    "b": {
+     "etiqueta": "De 3 a 4 h",
+     "valor": "300 €"
+    },
+    "ratio": 0.5,
+    "colorB": "rojo"
+   }
+  },
+  {
+   "tipo": "planta",
+   "voz": "Además, mientras esperas, te deben comida y bebida. Y hotel, si la salida pasa al día siguiente.",
+   "p": {
+    "texto": "Comida, bebida… [y hotel]"
+   },
+   "enfasis": [
+    "hotel"
+   ]
+  },
+  {
+   "tipo": "cita",
+   "voz": "Tres horas de espera pueden valer más que el billete.",
+   "p": {
+    "texto": "Tres horas de espera pueden valer {más que} [el billete]."
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Y cuánto más cobra de media un hombre que una mujer en España? Te lo cuento en el próximo vídeo.",
+   "p": {
+    "texto": "Próximo: la [brecha] del sueldo"
+   }
+  }
+ ]
+}

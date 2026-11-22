@@ -1,0 +1,182 @@
+{
+ "id": "032-cotizar-15-anos",
+ "titulo_corto": "Si solo cotizas 15 años",
+ "fuente": "Seguridad Social (guía de jubilación ISM): escala del art. 210 LGSS y su periodo transitorio 2023–2026",
+ "entrada_ya": true,
+ "escenas": [
+  {
+   "tipo": "cifra",
+   "voz": "Quince años cotizados. De mil ochocientos euros, cobras novecientos.",
+   "p": {
+    "intro": "Con 15 años cotizados:",
+    "desde": 1800,
+    "hasta": 900,
+    "sufijo": " €",
+    "color": "rojo",
+    "pie": "de una base reguladora de 1.800 €",
+    "cara": "triste"
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "La mitad. Ni un euro más.",
+   "p": {
+    "texto": "50 %",
+    "sub": "de tu base reguladora"
+   }
+  },
+  {
+   "tipo": "linea",
+   "voz": "Quince años es el mínimo para tener pensión. Y con el mínimo, cobras el cincuenta por ciento.",
+   "p": {
+    "titulo": "El mínimo",
+    "puntos": [
+     "15 años",
+     "Pensión",
+     "[50 %]"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "planta",
+   "voz": "Luego, cada mes de más suma: un cero coma veintiuno por ciento al principio, y un cero coma diecinueve después.",
+   "p": {
+    "texto": "+0,21 % … [+0,19 % por mes]"
+   }
+  },
+  {
+   "tipo": "barras",
+   "voz": "Con veinte años, el sesenta y dos por ciento. Con veinticinco, el setenta y tres. Con treinta, el ochenta y cinco.",
+   "p": {
+    "titulo": "Tu % de pensión",
+    "sub": "escala de 2026",
+    "datos": [
+     [
+      "15 años",
+      50
+     ],
+     [
+      "20 años",
+      62.38
+     ],
+     [
+      "25 años",
+      73.78
+     ],
+     [
+      "30 años",
+      85.18
+     ],
+     [
+      "36,5 años",
+      100
+     ]
+    ],
+    "resaltar": [
+     "15 años"
+    ],
+    "colorRes": "rojo",
+    "fmt": "# %",
+    "dec": 0,
+    "escala": 4,
+    "fs": 34,
+    "fsv": 34
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y cuánto hace falta para el cien por cien?",
+   "p": {
+    "texto": "¿Y para el [100 %]?",
+    "mano": "baston"
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "En dos mil veintiséis, treinta y seis años y seis meses. Desde dos mil veintisiete, treinta y siete.",
+   "p": {
+    "texto": "36,5 años",
+    "sub": "para el 100 % en 2026",
+    "color": "acento",
+    "cara": "o"
+   }
+  },
+  {
+   "tipo": "comparar",
+   "voz": "Con esa base de mil ochocientos: novecientos euros con quince años, mil ochocientos con treinta y seis y medio.",
+   "p": {
+    "a": {
+     "etiqueta": "36,5 años",
+     "valor": "1.800 €",
+     "num": 1800
+    },
+    "b": {
+     "etiqueta": "15 años",
+     "valor": "900 €"
+    },
+    "ratio": 0.5,
+    "colorB": "rojo"
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "Novecientos euros menos al mes. En catorce pagas, doce mil seiscientos euros al año.",
+   "p": {
+    "titulo": "LA DIFERENCIA",
+    "filas": [
+     [
+      "Con 36,5 años",
+      "1.800 €"
+     ],
+     [
+      "Con 15 años",
+      "900 €",
+      "rojo"
+     ]
+    ],
+    "total": [
+     "Al año",
+     "−12.600 €"
+    ],
+    "top": 420
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Fíjate: si se queda muy baja, puede haber complemento a mínimos, si cumples los requisitos.",
+   "p": {
+    "texto": "Puede haber [complemento a mínimos]"
+   },
+   "enfasis": [
+    "complemento"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Lo que la mueve: los años cotizados, la base reguladora y la edad de jubilación.",
+   "p": {
+    "items": [
+     "Años cotizados",
+     "Base reguladora",
+     "Edad de jubilación"
+    ],
+    "icono": "hucha"
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "Quince años te dan la pensión. Pero solo la mitad.",
+   "p": {
+    "texto": "15 años te dan la pensión. {Pero solo} [la mitad]."
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Y qué pasa si dejas de pagar la hipoteca? Te lo cuento en el próximo vídeo.",
+   "p": {
+    "texto": "Próximo: ¿y si dejas de pagar [la hipoteca]?"
+   }
+  }
+ ]
+}

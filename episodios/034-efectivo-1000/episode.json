@@ -1,0 +1,186 @@
+{
+ "id": "034-efectivo-1000",
+ "titulo_corto": "Pagar 1.000 € o más en efectivo",
+ "fuente": "Agencia Tributaria: limitación de pagos en efectivo, infracciones y sanciones (art. 7 Ley 7/2012)",
+ "entrada_ya": true,
+ "escenas": [
+  {
+   "tipo": "balanza",
+   "voz": "Pagas dos mil euros en efectivo. Multa: quinientos.",
+   "p": {
+    "texto": "[2.000 €] en efectivo",
+    "izq": {
+     "etiqueta": "pagas",
+     "valor": "2.000 €"
+    },
+    "der": {
+     "etiqueta": "multa",
+     "valor": "500 €",
+     "color": "rojo"
+    },
+    "inclina": -10
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Un veinticinco por ciento. Y puede caerte a ti.",
+   "p": {
+    "texto": "25 %",
+    "sub": "de lo pagado"
+   }
+  },
+  {
+   "tipo": "linea",
+   "voz": "En España, si una de las partes es empresa o profesional, no se puede pagar en efectivo mil euros o más.",
+   "p": {
+    "titulo": "La regla",
+    "puntos": [
+     "Empresa o profesional",
+     "Efectivo",
+     "[1.000 € o más]"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Por debajo de mil euros, sí. Mil o más, ya no.",
+   "p": {
+    "intro": "En efectivo, solo:",
+    "hasta": 1000,
+    "prefijo": "< ",
+    "sufijo": " €",
+    "pie": "1.000 € o más: infracción grave",
+    "cara": "o"
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y quién paga la multa: el que paga o el que cobra?",
+   "p": {
+    "texto": "¿El que paga… o [el que cobra]?",
+    "mano": "billete"
+   }
+  },
+  {
+   "tipo": "iconos",
+   "voz": "Los dos. Hacienda puede ir contra cualquiera de los dos, o contra ambos.",
+   "p": {
+    "texto": "[Los dos] responden",
+    "n": 2,
+    "icono": "persona",
+    "cols": 2,
+    "tam": 300
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "La reforma de la cocina, tres mil euros en billetes: setecientos cincuenta de multa.",
+   "p": {
+    "titulo": "REFORMA",
+    "filas": [
+     [
+      "Pago en efectivo",
+      "3.000 €"
+     ],
+     [
+      "Sanción 25 %",
+      "750 €",
+      "rojo"
+     ]
+    ],
+    "total": [
+     "Multa",
+     "750 €"
+    ],
+    "top": 420
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Fíjate: el veinticinco por ciento se calcula sobre todo lo pagado, no solo sobre lo que pasa de mil.",
+   "p": {
+    "texto": "Sobre [todo] lo pagado"
+   },
+   "enfasis": [
+    "todo"
+   ]
+  },
+  {
+   "tipo": "barras",
+   "voz": "Mil euros: doscientos cincuenta de multa. Dos mil: quinientos. Cinco mil: mil doscientos cincuenta.",
+   "p": {
+    "titulo": "La multa",
+    "sub": "25 % de lo pagado en efectivo",
+    "datos": [
+     [
+      "1.000 €",
+      250
+     ],
+     [
+      "2.000 €",
+      500
+     ],
+     [
+      "5.000 €",
+      1250
+     ]
+    ],
+    "resaltar": [
+     "5.000 €"
+    ],
+    "colorRes": "rojo",
+    "fmt": "# €",
+    "dec": 0,
+    "escala": 0.3,
+    "fs": 40,
+    "fsv": 38
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Y si la reforma fuera de diez mil euros, la multa subiría a dos mil quinientos.",
+   "p": {
+    "intro": "Reforma de 10.000 €:",
+    "hasta": 2500,
+    "sufijo": " €",
+    "color": "rojo",
+    "pie": "multa del 25 %",
+    "cara": "triste"
+   }
+  },
+  {
+   "tipo": "planta",
+   "voz": "En algunos casos, si se cumplen ciertas condiciones, la sanción se reduce a la mitad.",
+   "p": {
+    "texto": "[−50 %] en algunos casos"
+   }
+  },
+  {
+   "tipo": "lista",
+   "voz": "Y queda libre quien lo denuncia en los tres meses siguientes, con el importe y quién es la otra parte.",
+   "p": {
+    "items": [
+     "Denunciar en 3 meses",
+     "Dar el importe",
+     "Identificar al otro"
+    ],
+    "icono": "banco"
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "El efectivo no deja rastro. Hasta que alguien lo cuenta.",
+   "p": {
+    "texto": "El efectivo no deja rastro. {Hasta que} [alguien lo cuenta]."
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Y qué pasa si devuelves lo que compraste en el Black Friday? Te lo cuento en el próximo vídeo.",
+   "p": {
+    "texto": "Próximo: devolver lo del [Black Friday]"
+   }
+  }
+ ]
+}

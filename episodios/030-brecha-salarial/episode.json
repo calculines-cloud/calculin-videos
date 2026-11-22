@@ -1,0 +1,169 @@
+{
+ "id": "030-brecha-salarial",
+ "titulo_corto": "La brecha del sueldo: 5.152 € al año",
+ "fuente": "INE, Encuesta Anual de Estructura Salarial 2024 (28-may-2026)",
+ "entrada_ya": true,
+ "escenas": [
+  {
+   "tipo": "comparar",
+   "voz": "Ellos, treinta y dos mil euros al año. Ellas, veintiséis mil novecientos.",
+   "p": {
+    "a": {
+     "etiqueta": "Hombres",
+     "valor": "32.057 €",
+     "num": 32057
+    },
+    "b": {
+     "etiqueta": "Mujeres",
+     "valor": "26.904 €"
+    },
+    "ratio": 0.839,
+    "colorB": "rojo"
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Cinco mil ciento cincuenta euros de diferencia.",
+   "p": {
+    "texto": "−5.152 €",
+    "sub": "al año, de media"
+   }
+  },
+  {
+   "tipo": "linea",
+   "voz": "Son los salarios brutos medios de dos mil veinticuatro, según la Encuesta de Estructura Salarial del INE.",
+   "p": {
+    "titulo": "El dato",
+    "puntos": [
+     "INE",
+     "Salario medio",
+     "[2024]"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Por cada cien euros que cobra un hombre de media, una mujer cobra ochenta y tres coma nueve.",
+   "p": {
+    "intro": "Por cada 100 € de él:",
+    "hasta": 83.9,
+    "dec": 1,
+    "sufijo": " €",
+    "pie": "cobra ella (media)",
+    "cara": "o"
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y si lo pasamos a días del año?",
+   "p": {
+    "texto": "¿Y en [días] del año?",
+    "mano": "moneda"
+   }
+  },
+  {
+   "tipo": "contador",
+   "voz": "La diferencia equivale a unos cincuenta y ocho días de su sueldo.",
+   "p": {
+    "desde": 0,
+    "hasta": 58,
+    "sufijo": " días",
+    "intro": "Sueldo de diferencia:",
+    "ejeIni": "1 ene",
+    "ejeFin": "31 dic",
+    "pie": "5.152 € ÷ sueldo diario medio de él",
+    "tam": 190
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Al mes, en doce pagas, son unos cuatrocientos veintinueve euros menos.",
+   "p": {
+    "intro": "Al mes (12 pagas):",
+    "hasta": 429,
+    "prefijo": "−",
+    "sufijo": " €",
+    "color": "rojo",
+    "pie": "5.152 € ÷ 12",
+    "icono": "hucha",
+    "cara": "triste"
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Como si, desde el dos de noviembre, ella trabajara gratis.",
+   "p": {
+    "texto": "2 NOV",
+    "sub": "desde ahí, [gratis]"
+   },
+   "enfasis": [
+    "gratis"
+   ]
+  },
+  {
+   "tipo": "iconos",
+   "voz": "En diez años, la diferencia acumulada pasa de cincuenta y un mil euros.",
+   "p": {
+    "texto": "10 años → [51.526 €]",
+    "n": 10,
+    "icono": "billete",
+    "cols": 5
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Fíjate: el INE avisa de que esta cifra hay que matizarla, porque compara medias.",
+   "p": {
+    "texto": "Hay que [matizarla]"
+   },
+   "enfasis": [
+    "matizarla"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Influyen la jornada, el tipo de contrato, la ocupación y la antigüedad.",
+   "p": {
+    "items": [
+     "Jornada",
+     "Tipo de contrato",
+     "Ocupación",
+     "Antigüedad"
+    ],
+    "icono": "hucha"
+   }
+  },
+  {
+   "tipo": "balanza",
+   "voz": "Aun así, en la media, la balanza sigue sin equilibrarse. Y en dos mil veinticuatro el sueldo de ellos subió algo más: un cinco coma cinco por ciento, frente a un cinco coma uno.",
+   "p": {
+    "texto": "La media, [sin equilibrar]",
+    "izq": {
+     "etiqueta": "hombres +5,5 %",
+     "valor": "32.057 €"
+    },
+    "der": {
+     "etiqueta": "mujeres +5,1 %",
+     "valor": "26.904 €",
+     "color": "rojo"
+    },
+    "inclina": -10
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "Mismo año, misma encuesta. Cinco mil euros de distancia.",
+   "p": {
+    "texto": "Mismo año. {Misma encuesta.} [5.152 € de distancia]."
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Y qué pasa si vendes tu piso y ganas cincuenta mil euros? Te lo cuento en el próximo vídeo.",
+   "p": {
+    "texto": "Próximo: vendes tu piso y [ganas 50.000 €]"
+   }
+  }
+ ]
+}

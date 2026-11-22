@@ -1,0 +1,181 @@
+{
+ "id": "031-vender-piso",
+ "titulo_corto": "Vendes tu piso y ganas 50.000 €",
+ "fuente": "AEAT, Manual práctico IRPF 2025: escala de la base liquidable del ahorro",
+ "entrada_ya": true,
+ "escenas": [
+  {
+   "tipo": "casa",
+   "voz": "Vendes tu piso y ganas cincuenta mil euros. Hacienda se lleva diez mil.",
+   "p": {
+    "texto": "Ganas [50.000 €]",
+    "precio": 50000,
+    "desde": 0,
+    "sub": "vendiendo tu piso",
+    "tamP": 54
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Diez mil trescientos ochenta, exactamente.",
+   "p": {
+    "texto": "−10.380 €",
+    "sub": "para Hacienda"
+   }
+  },
+  {
+   "tipo": "linea",
+   "voz": "Esa ganancia va a la base del ahorro del IRPF, la misma de los intereses y las acciones.",
+   "p": {
+    "titulo": "Dónde tributa",
+    "puntos": [
+     "Vendes",
+     "Ganancia",
+     "[IRPF del ahorro]"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "barras",
+   "voz": "Y paga por tramos: diecinueve por ciento hasta seis mil euros, veintiuno hasta cincuenta mil, veintitrés hasta doscientos mil. Y sigue subiendo hasta el treinta.",
+   "p": {
+    "titulo": "Tramos del ahorro",
+    "sub": "tramos de ganancia (€) · IRPF 2025",
+    "datos": [
+     [
+      "6 mil",
+      19
+     ],
+     [
+      "50 mil",
+      21
+     ],
+     [
+      "200 mil",
+      23
+     ],
+     [
+      "300 mil",
+      27
+     ],
+     [
+      "+300 mil",
+      30
+     ]
+    ],
+    "resaltar": [
+     "≤50.000 €"
+    ],
+    "fmt": "# %",
+    "dec": 0,
+    "escala": 13,
+    "fs": 34,
+    "fsv": 34
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "Con cincuenta mil: mil ciento cuarenta por los primeros seis mil, y nueve mil doscientos cuarenta por el resto.",
+   "p": {
+    "titulo": "TU GANANCIA",
+    "filas": [
+     [
+      "6.000 € × 19 %",
+      "1.140 €"
+     ],
+     [
+      "44.000 € × 21 %",
+      "9.240 €"
+     ]
+    ],
+    "total": [
+     "A pagar",
+     "10.380 €"
+    ],
+    "top": 420
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero, ¿qué es exactamente la ganancia?",
+   "p": {
+    "texto": "¿Qué es [la ganancia]?",
+    "icono": "casa"
+   }
+  },
+  {
+   "tipo": "planta",
+   "voz": "No es lo que cobras. Es lo que vendes, menos lo que te costó, con sus gastos.",
+   "p": {
+    "texto": "Venta − compra − [gastos]"
+   },
+   "enfasis": [
+    "gastos"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Si compraste por ciento cincuenta mil y vendes por doscientos mil, la ganancia ronda los cincuenta mil, menos los gastos.",
+   "p": {
+    "intro": "200.000 − 150.000 =",
+    "hasta": 50000,
+    "sufijo": " €",
+    "pie": "menos gastos de compra y venta",
+    "icono": "casa",
+    "cara": "o"
+   }
+  },
+  {
+   "tipo": "comparar",
+   "voz": "Y si ganas el doble, pagas algo más del doble: veintiún mil ochocientos ochenta.",
+   "p": {
+    "a": {
+     "etiqueta": "Ganas 50.000",
+     "valor": "10.380 €",
+     "num": 10380
+    },
+    "b": {
+     "etiqueta": "Ganas 100.000",
+     "valor": "21.880 €"
+    },
+    "ratio": 2.108,
+    "colorB": "rojo"
+   }
+  },
+  {
+   "tipo": "iconos",
+   "voz": "De cada diez euros que ganas, unos dos van a Hacienda.",
+   "p": {
+    "texto": "De cada 10 € → [≈2 a Hacienda]",
+    "n": 2.08,
+    "icono": "moneda",
+    "cols": 3
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Fíjate: hay casos con exención, como reinvertir en tu nueva vivienda habitual o tener más de sesenta y cinco años.",
+   "p": {
+    "texto": "Hay casos con [exención]"
+   },
+   "enfasis": [
+    "exención"
+   ]
+  },
+  {
+   "tipo": "cita",
+   "voz": "No pagas por vender tu casa. Pagas por lo que ganas al venderla.",
+   "p": {
+    "texto": "No pagas por vender. {Pagas por} [lo que ganas]."
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Y qué pasa si solo cotizas quince años? Te lo cuento en el próximo vídeo.",
+   "p": {
+    "texto": "Próximo: ¿y si cotizas [solo 15 años]?"
+   }
+  }
+ ]
+}

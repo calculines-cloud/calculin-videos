@@ -1,0 +1,161 @@
+{
+ "id": "035-devolver-black-friday",
+ "titulo_corto": "Devolver lo del Black Friday",
+ "fuente": "Centro Europeo del Consumidor en España (Ministerio de Consumo): devoluciones en compras online",
+ "entrada_ya": true,
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "voz": "¿Trescientos euros en el Black Friday? Tienes catorce días para echarte atrás.",
+   "p": {
+    "texto": "¿[300 €] en el Black Friday?",
+    "icono": "carrito"
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Catorce días. Sin dar ninguna explicación.",
+   "p": {
+    "texto": "14 días",
+    "sub": "sin explicaciones",
+    "color": "acento",
+    "cara": "sonrisa"
+   }
+  },
+  {
+   "tipo": "linea",
+   "voz": "Es el derecho de desistimiento de las compras a distancia. Los días cuentan desde que recibes el producto.",
+   "p": {
+    "titulo": "Compras online",
+    "puntos": [
+     "Compras",
+     "Lo recibes",
+     "[14 días]"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Si te llega el uno de diciembre, tienes hasta el quince para avisar.",
+   "p": {
+    "intro": "Te llega el 1 de diciembre:",
+    "desde": 1,
+    "hasta": 15,
+    "prefijo": "hasta el ",
+    "sufijo": " dic",
+    "pie": "14 días naturales",
+    "icono": "carrito",
+    "cara": "o",
+    "tam": 120
+   }
+  },
+  {
+   "tipo": "titulo",
+   "voz": "Eso sí, tienes que comunicarlo antes de que acabe el plazo. Vale cualquier escrito claro.",
+   "p": {
+    "texto": "Avisas [por escrito]",
+    "icono": "carrito",
+    "tam": 96
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "Y el vendedor tiene que devolverte el dinero como tarde catorce días después, por el mismo medio de pago y sin cobrarte nada por ello.",
+   "p": {
+    "titulo": "DEVOLUCIÓN",
+    "filas": [
+     [
+      "Tu compra",
+      "300 €"
+     ],
+     [
+      "Plazo máximo",
+      "14 días"
+     ]
+    ],
+    "total": [
+     "Te devuelven",
+     "300 €"
+    ],
+    "top": 420
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "En el peor caso, veintiocho días hasta ver tu dinero.",
+   "p": {
+    "texto": "28 días",
+    "sub": "14 para decidir + [14 para pagarte]"
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y quién paga el envío de vuelta?",
+   "p": {
+    "texto": "¿Y [el envío] de vuelta?",
+    "icono": "carrito"
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Normalmente lo pagas tú. Pero si el vendedor no te avisó de que te tocaba, no pagas nada.",
+   "p": {
+    "texto": "Sin aviso, [no lo pagas]"
+   }
+  },
+  {
+   "tipo": "balanza",
+   "voz": "El envío de ida también se devuelve. Si elegiste uno más caro que el normal, esa diferencia no.",
+   "p": {
+    "texto": "El envío [de ida]",
+    "izq": {
+     "etiqueta": "envío normal",
+     "valor": "Vuelve"
+    },
+    "der": {
+     "etiqueta": "extra exprés",
+     "valor": "No",
+     "color": "rojo"
+    },
+    "inclina": -8
+   }
+  },
+  {
+   "tipo": "lista",
+   "voz": "Y no vale para todo: productos personalizados, precintados que abres por higiene o viajes con fecha fija.",
+   "p": {
+    "items": [
+     "Personalizados",
+     "Precintados por higiene",
+     "Viajes con fecha"
+    ],
+    "icono": "carrito"
+   }
+  },
+  {
+   "tipo": "planta",
+   "voz": "Probarlo, sí. Pero si lo usas de más, te pueden descontar lo que pierda de valor.",
+   "p": {
+    "texto": "Probar, sí. [Usar, no tanto.]"
+   },
+   "enfasis": [
+    "valor"
+   ]
+  },
+  {
+   "tipo": "cita",
+   "voz": "Comprar con prisa es fácil. Para pensarlo, tienes catorce días.",
+   "p": {
+    "texto": "Comprar con prisa es fácil. {Para pensarlo,} [14 días]."
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Y qué pasa si te suben el alquiler este año? Te lo cuento en el próximo vídeo. Sígueme para no perdértelo.",
+   "p": {
+    "texto": "Próximo: ¿y si te suben [el alquiler]?"
+   }
+  }
+ ]
+}

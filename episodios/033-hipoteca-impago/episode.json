@@ -1,0 +1,194 @@
+{
+ "id": "033-hipoteca-impago",
+ "titulo_corto": "Si dejas de pagar la hipoteca",
+ "fuente": "Banco de España (Portal del Cliente Bancario): vencimiento anticipado e interés de demora, Ley 5/2019",
+ "entrada_ya": true,
+ "escenas": [
+  {
+   "tipo": "ticket",
+   "voz": "Ocho recibos sin pagar. Y el banco ya puede pedirte la hipoteca entera.",
+   "p": {
+    "titulo": "RECIBOS SIN PAGAR",
+    "filas": [
+     [
+      "Recibo 1",
+      "632 €",
+      "rojo"
+     ],
+     [
+      "Recibo 2",
+      "632 €",
+      "rojo"
+     ],
+     [
+      "Recibo 3",
+      "632 €",
+      "rojo"
+     ],
+     [
+      "Recibo 4",
+      "632 €",
+      "rojo"
+     ],
+     [
+      "Recibo 5",
+      "632 €",
+      "rojo"
+     ],
+     [
+      "Recibo 6",
+      "632 €",
+      "rojo"
+     ],
+     [
+      "Recibo 7",
+      "632 €",
+      "rojo"
+     ],
+     [
+      "Recibo 8",
+      "632 €",
+      "rojo"
+     ]
+    ],
+    "total": [
+     "Debes",
+     "5.059 €"
+    ],
+    "top": 300,
+    "fs": 40
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Ciento cincuenta mil euros, de golpe.",
+   "p": {
+    "texto": "150.000 €",
+    "sub": "de golpe",
+    "tam": 140
+   }
+  },
+  {
+   "tipo": "linea",
+   "voz": "Supón una hipoteca de ciento cincuenta mil euros, al tres por ciento y a treinta años: unos seiscientos treinta y dos euros al mes.",
+   "p": {
+    "titulo": "El escenario",
+    "puntos": [
+     "150.000 €",
+     "3 % · 30 años",
+     "[632 €/mes]"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y cuándo puede el banco darla por vencida y reclamártelo todo?",
+   "p": {
+    "texto": "¿Cuándo puede [reclamarlo todo]?",
+    "icono": "banco"
+   }
+  },
+  {
+   "tipo": "balanza",
+   "voz": "La ley pone un mínimo. En la primera mitad del préstamo, el tres por ciento del capital o doce cuotas. En la segunda, el siete por ciento o quince.",
+   "p": {
+    "texto": "Lo que marca [la ley]",
+    "izq": {
+     "etiqueta": "1.ª mitad",
+     "valor": "3 % o 12"
+    },
+    "der": {
+     "etiqueta": "2.ª mitad",
+     "valor": "7 % o 15",
+     "color": "rojo"
+    },
+    "inclina": 8
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "El tres por ciento de ciento cincuenta mil euros son cuatro mil quinientos euros de recibos sin pagar.",
+   "p": {
+    "intro": "3 % de 150.000 € =",
+    "hasta": 4500,
+    "sufijo": " €",
+    "icono": "casa",
+    "cara": "o"
+   }
+  },
+  {
+   "tipo": "iconos",
+   "voz": "Con recibos de seiscientos treinta y dos, eso se supera en el octavo. No hace falta llegar a doce.",
+   "p": {
+    "texto": "4.500 € → [el 8.º recibo]",
+    "n": 8,
+    "icono": "billete",
+    "cols": 4
+   },
+   "enfasis": [
+    "octavo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Fíjate: antes, el banco tiene que reclamarte el pago y darte al menos un mes para ponerte al día.",
+   "p": {
+    "texto": "Antes, [un mes] de plazo"
+   }
+  },
+  {
+   "tipo": "planta",
+   "voz": "Y mientras, lo que debes genera intereses de demora: tu tipo, más tres puntos.",
+   "p": {
+    "texto": "Tu tipo + [3 puntos]"
+   },
+   "enfasis": [
+    "demora"
+   ]
+  },
+  {
+   "tipo": "comparar",
+   "voz": "En este ejemplo, del tres al seis por ciento.",
+   "p": {
+    "a": {
+     "etiqueta": "Tipo normal",
+     "valor": "3 %",
+     "num": 3
+    },
+    "b": {
+     "etiqueta": "Demora",
+     "valor": "6 %"
+    },
+    "ratio": 2,
+    "colorB": "rojo"
+   }
+  },
+  {
+   "tipo": "lista",
+   "voz": "Tres cosas deciden cuándo llega ese momento: el capital, la cuota y en qué mitad del préstamo estás.",
+   "p": {
+    "items": [
+     "El capital",
+     "La cuota",
+     "En qué mitad estás"
+    ],
+    "icono": "banco"
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "No siempre son doce recibos. Depende de cuánto debes.",
+   "p": {
+    "texto": "No siempre son 12 recibos. {Depende de} [cuánto debes]."
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Y qué pasa si pagas en efectivo más de mil euros? Te lo cuento en el próximo vídeo.",
+   "p": {
+    "texto": "Próximo: pagar [1.000 €] en efectivo"
+   }
+  }
+ ]
+}
