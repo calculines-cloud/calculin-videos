@@ -1,0 +1,172 @@
+{
+ "id": "036-subida-alquiler",
+ "titulo_corto": "Te suben el alquiler: 44 € o 18 €",
+ "fuente": "BOE: LAU art. 18 y RDL 29/2026 (DF 6.ª, convalidado 12-nov-2026); INE: IPC e IRAV oct-2026",
+ "entrada_ya": true,
+ "escenas": [
+  {
+   "tipo": "comparar",
+   "voz": "Con el IPC, tu alquiler de novecientos euros subiría cuarenta y cuatro al mes.",
+   "p": {
+    "a": {
+     "etiqueta": "Con el IPC",
+     "valor": "+44 €",
+     "num": 44
+    },
+    "b": {
+     "etiqueta": "Con la ley",
+     "valor": "+18 €"
+    },
+    "ratio": 0.41
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Pero ahora la ley lo deja en dieciocho, como mucho.",
+   "p": {
+    "texto": "+18 €",
+    "sub": "al mes, como máximo",
+    "color": "acento",
+    "cara": "sonrisa"
+   }
+  },
+  {
+   "tipo": "linea",
+   "voz": "Primero, mira tu contrato. Si no dice nada de actualizar la renta, no te la pueden subir. Ni un euro.",
+   "p": {
+    "titulo": "La regla",
+    "puntos": [
+     "Tu contrato",
+     "¿Hay pacto?",
+     "[Sin pacto, 0 €]"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y si sí lo dice?",
+   "p": {
+    "texto": "¿Y si [sí lo dice]?",
+    "icono": "casa"
+   }
+  },
+  {
+   "tipo": "barras",
+   "voz": "Con el IPC de octubre, un cuatro coma nueve por ciento, serían cuarenta y cuatro euros. Con el índice del INE para alquileres, veintitrés.",
+   "p": {
+    "titulo": "Cuánto subiría",
+    "sub": "sobre 900 € al mes · oct-2026",
+    "datos": [
+     [
+      "IPC",
+      44.1
+     ],
+     [
+      "IRAV",
+      23.13
+     ],
+     [
+      "Tope 2 %",
+      18
+     ]
+    ],
+    "resaltar": [
+     "Tope 2 %"
+    ],
+    "fmt": "# €",
+    "dec": 0,
+    "escala": 8,
+    "fs": 40,
+    "fsv": 38
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero un decreto de octubre, ya convalidado, pone un tope extra hasta finales de dos mil veintisiete: el dos por ciento, si no pactáis otra cosa.",
+   "p": {
+    "texto": "Hasta 2027: [máximo 2 %]"
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Dos por ciento de novecientos: dieciocho euros al mes.",
+   "p": {
+    "intro": "900 € × 2 % =",
+    "hasta": 18,
+    "sufijo": " €",
+    "pie": "al mes, como máximo",
+    "icono": "casa",
+    "cara": "o"
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "En un año, doscientos dieciséis euros en vez de quinientos veintinueve. Trescientos trece de diferencia.",
+   "p": {
+    "titulo": "TU AÑO",
+    "filas": [
+     [
+      "Con el IPC",
+      "529 €",
+      "rojo"
+     ],
+     [
+      "Con el tope",
+      "216 €"
+     ]
+    ],
+    "total": [
+     "Diferencia",
+     "313 €"
+    ],
+    "top": 420
+   }
+  },
+  {
+   "tipo": "planta",
+   "voz": "Y si tu alquiler ya supera el índice de precios de referencia del Gobierno, la subida es cero.",
+   "p": {
+    "texto": "Por encima del índice: [0 €]"
+   },
+   "enfasis": [
+    "cero"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Así que tres cosas deciden tu subida: lo que firmaste, la fecha en que toca y si tu renta supera el índice.",
+   "p": {
+    "items": [
+     "Lo que firmaste",
+     "La fecha de la subida",
+     "Tu renta y el índice"
+    ],
+    "icono": "casa"
+   }
+  },
+  {
+   "tipo": "titulo",
+   "voz": "Fíjate: la subida te la tienen que comunicar por escrito, y vale desde el mes siguiente.",
+   "p": {
+    "texto": "Por [escrito]",
+    "icono": "casa",
+    "tam": 110
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "Con el IPC, cuarenta y cuatro euros. Con la ley, dieciocho.",
+   "p": {
+    "texto": "Con el IPC, 44 €. {Con la ley,} [18 €]."
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Y qué pasa si te embargan la nómina? Te lo cuento en el próximo vídeo. Sígueme para no perdértelo.",
+   "p": {
+    "texto": "Próximo: si te embargan [la nómina]"
+   }
+  }
+ ]
+}

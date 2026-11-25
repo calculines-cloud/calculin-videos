@@ -1,0 +1,175 @@
+{
+ "id": "040-dos-pagadores",
+ "titulo_corto": "Dos pagadores: declaras desde 15.876 €",
+ "fuente": "AEAT, Manual práctico Renta 2025: contribuyentes no obligados a declarar (cuadro resumen)",
+ "entrada_ya": true,
+ "escenas": [
+  {
+   "tipo": "balanza",
+   "voz": "Ganas dieciséis mil euros al año. Con un pagador, no declaras. Con dos, sí.",
+   "p": {
+    "texto": "[16.000 €] al año",
+    "izq": {
+     "etiqueta": "un pagador",
+     "valor": "No"
+    },
+    "der": {
+     "etiqueta": "dos pagadores",
+     "valor": "Sí",
+     "color": "rojo"
+    },
+    "inclina": 10
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "El límite baja a quince mil ochocientos setenta y seis.",
+   "p": {
+    "texto": "15.876 €",
+    "sub": "el límite con [dos pagadores]",
+    "tam": 140
+   }
+  },
+  {
+   "tipo": "linea",
+   "voz": "Con un solo pagador, no estás obligado a declarar hasta veintidós mil euros de sueldo.",
+   "p": {
+    "titulo": "La regla",
+    "puntos": [
+     "Un pagador",
+     "Hasta 22.000 €",
+     "[No declaras]"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y cuándo cuenta el segundo pagador?",
+   "p": {
+    "texto": "¿Cuándo cuenta [el segundo]?",
+    "icono": "banco"
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Cuando el segundo y los demás te pagan, juntos, más de mil quinientos euros al año.",
+   "p": {
+    "intro": "El 2.º pagador, más de:",
+    "hasta": 1500,
+    "sufijo": " €",
+    "pie": "al año, sumando el 2.º y los demás",
+    "cara": "o"
+   }
+  },
+  {
+   "tipo": "barras",
+   "voz": "Veintidós mil frente a quince mil ochocientos setenta y seis. Más de seis mil euros de diferencia.",
+   "p": {
+    "titulo": "Límite para declarar",
+    "sub": "sueldos · Renta 2025",
+    "datos": [
+     [
+      "1 pagador",
+      22000
+     ],
+     [
+      "2 pagadores",
+      15876
+     ]
+    ],
+    "resaltar": [
+     "2 pagadores"
+    ],
+    "colorRes": "rojo",
+    "fmt": "# €",
+    "dec": 0,
+    "escala": 0.02,
+    "fs": 38,
+    "fsv": 38
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Fíjate: el paro también cuenta como pagador. Igual que cambiar de empresa a mitad de año.",
+   "p": {
+    "texto": "El [paro] también cuenta"
+   }
+  },
+  {
+   "tipo": "iconos",
+   "voz": "Dos empresas en el mismo año, dos pagadores.",
+   "p": {
+    "texto": "2 empresas → [2 pagadores]",
+    "n": 2,
+    "icono": "persona",
+    "cols": 2,
+    "tam": 300
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "Por ejemplo: diez mil euros de una empresa y seis mil de otra. Dieciséis mil en total, y el segundo pasa de mil quinientos.",
+   "p": {
+    "titulo": "TU AÑO",
+    "filas": [
+     [
+      "Empresa A",
+      "10.000 €"
+     ],
+     [
+      "Empresa B",
+      "6.000 €"
+     ]
+    ],
+    "total": [
+     "Total",
+     "16.000 €"
+    ],
+    "top": 420
+   }
+  },
+  {
+   "tipo": "planta",
+   "voz": "¿El problema? Cada uno te retiene como si fuera el único. Y al juntarlo todo, a veces sale a pagar.",
+   "p": {
+    "texto": "Cada uno retiene [por su lado]"
+   }
+  },
+  {
+   "tipo": "lista",
+   "voz": "Así que tres números deciden si declaras: lo que ganas, cuántos pagadores tienes y cuánto te pagó el segundo.",
+   "p": {
+    "items": [
+     "Lo que ganas",
+     "Cuántos pagadores",
+     "Lo del 2.º pagador"
+    ],
+    "icono": "banco"
+   }
+  },
+  {
+   "tipo": "titulo",
+   "voz": "Ojo: estar obligado a declarar no significa pagar. Puede salirte a devolver.",
+   "p": {
+    "texto": "Declarar ≠ [pagar]",
+    "icono": "banco",
+    "tam": 110
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "Mismo sueldo, otro pagador, otra regla.",
+   "p": {
+    "texto": "Mismo sueldo. {Otro pagador.} [Otra regla]."
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Y qué pasa con la pensión de viudedad? Te lo cuento en el próximo vídeo. Sígueme para no perdértelo.",
+   "p": {
+    "texto": "Próximo: la pensión de [viudedad]"
+   }
+  }
+ ]
+}

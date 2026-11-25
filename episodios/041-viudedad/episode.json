@@ -1,0 +1,168 @@
+{
+ "id": "041-viudedad",
+ "titulo_corto": "Pensión de viudedad: 52 % de la base",
+ "fuente": "Seguridad Social (revista oficial): la pensión de viudedad, preguntas y respuestas",
+ "entrada_ya": true,
+ "escenas": [
+  {
+   "tipo": "grande",
+   "voz": "Ochocientos treinta y dos euros de viudedad, sobre una base de mil seiscientos.",
+   "p": {
+    "texto": "832 €",
+    "sub": "de una base de [1.600 €]",
+    "tam": 160
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Apenas la mitad: el cincuenta y dos por ciento.",
+   "p": {
+    "intro": "Lo general:",
+    "hasta": 52,
+    "sufijo": " %",
+    "pie": "de la base reguladora",
+    "cara": "o"
+   }
+  },
+  {
+   "tipo": "linea",
+   "voz": "La persona fallecida debía tener quinientos días cotizados en los últimos cinco años, o quince años si no estaba de alta.",
+   "p": {
+    "titulo": "El requisito",
+    "puntos": [
+     "De alta",
+     "500 días en 5 años",
+     "[o 15 años]"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Se puede cobrar más?",
+   "p": {
+    "texto": "¿Se puede cobrar [más]?",
+    "mano": "baston"
+   }
+  },
+  {
+   "tipo": "barras",
+   "voz": "Sí: el sesenta por ciento, novecientos sesenta euros. O el setenta, mil ciento veinte.",
+   "p": {
+    "titulo": "Tu pensión",
+    "sub": "base reguladora de 1.600 €",
+    "datos": [
+     [
+      "52 %",
+      832
+     ],
+     [
+      "60 %",
+      960
+     ],
+     [
+      "70 %",
+      1120
+     ]
+    ],
+    "resaltar": [
+     "70 %"
+    ],
+    "fmt": "# €",
+    "dec": 0,
+    "escala": 0.3,
+    "fs": 40,
+    "fsv": 38
+   }
+  },
+  {
+   "tipo": "lista",
+   "voz": "El sesenta, con más de sesenta y cinco años, sin otra pensión pública y sin ingresos por encima de un límite.",
+   "p": {
+    "items": [
+     "Más de 65 años",
+     "Sin otra pensión",
+     "Ingresos bajo el límite"
+    ],
+    "icono": "hucha"
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Fíjate: el setenta exige cargas familiares, que la pensión sea tu principal ingreso y no pasar de un límite de rentas.",
+   "p": {
+    "texto": "El 70 %: [cargas familiares]"
+   }
+  },
+  {
+   "tipo": "comparar",
+   "voz": "De ochocientos treinta y dos a mil ciento veinte. Doscientos ochenta y ocho euros al mes de diferencia.",
+   "p": {
+    "a": {
+     "etiqueta": "Con el 70 %",
+     "valor": "1.120 €",
+     "num": 1120
+    },
+    "b": {
+     "etiqueta": "Con el 52 %",
+     "valor": "832 €"
+    },
+    "ratio": 0.74,
+    "colorB": "rojo"
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "En catorce pagas, más de cuatro mil euros al año.",
+   "p": {
+    "titulo": "AL AÑO (14 PAGAS)",
+    "filas": [
+     [
+      "Con el 52 %",
+      "11.648 €"
+     ],
+     [
+      "Con el 70 %",
+      "15.680 €"
+     ]
+    ],
+    "total": [
+     "Diferencia",
+     "4.032 €"
+    ],
+    "top": 420
+   }
+  },
+  {
+   "tipo": "planta",
+   "voz": "¿Y si vuelves a casarte o tienes nueva pareja de hecho? En general, se extingue.",
+   "p": {
+    "texto": "Nueva boda: [se extingue]"
+   }
+  },
+  {
+   "tipo": "titulo",
+   "voz": "Salvo algunas excepciones, como tener más de sesenta y un años.",
+   "p": {
+    "texto": "Salvo [excepciones]",
+    "icono": "hucha",
+    "mano": "baston",
+    "tam": 110
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "No es la mitad de su pensión. Es el cincuenta y dos por ciento de su base reguladora.",
+   "p": {
+    "texto": "No es la mitad de su pensión. {Es el 52 %} [de su base]."
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Y qué pasa si cobras el salario mínimo? Te lo cuento en el próximo vídeo. Sígueme para no perdértelo.",
+   "p": {
+    "texto": "Próximo: el salario mínimo [desde 2018]"
+   }
+  }
+ ]
+}

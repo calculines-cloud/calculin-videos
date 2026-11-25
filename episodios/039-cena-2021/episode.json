@@ -1,0 +1,192 @@
+{
+ "id": "039-cena-2021",
+ "titulo_corto": "Tu cena de 50 € de 2021 hoy cuesta 67",
+ "fuente": "INE, IPC en un clic (base 2025): grupos ECOICOP ene-2021 → oct-2026",
+ "entrada_ya": true,
+ "escenas": [
+  {
+   "tipo": "precio",
+   "voz": "Una cena de cincuenta euros en enero de dos mil veintiuno hoy cuesta sesenta y siete.",
+   "p": {
+    "titulo": "La [misma] cena",
+    "antes": "Ene. 2021",
+    "despues": "Oct. 2026",
+    "desde": 50,
+    "hasta": 67
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Diecisiete euros más. Por lo mismo.",
+   "p": {
+    "texto": "+17 €",
+    "sub": "por la [misma] cena"
+   }
+  },
+  {
+   "tipo": "linea",
+   "voz": "Es el IPC del INE para restaurantes y alojamiento: un treinta y cuatro por ciento más desde enero de dos mil veintiuno.",
+   "p": {
+    "titulo": "El dato",
+    "puntos": [
+     "INE",
+     "IPC",
+     "[Restaurantes +34 %]"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "comparar",
+   "voz": "Más que el IPC general, que sube un veintiocho coma dos.",
+   "p": {
+    "a": {
+     "etiqueta": "Restaurantes",
+     "valor": "+34 %",
+     "num": 34
+    },
+    "b": {
+     "etiqueta": "IPC general",
+     "valor": "+28,2 %"
+    },
+    "ratio": 0.83
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y qué es lo que menos ha subido?",
+   "p": {
+    "texto": "¿Y lo que [menos] sube?",
+    "mano": "moneda"
+   }
+  },
+  {
+   "tipo": "barras",
+   "voz": "Información y comunicaciones: solo un cuatro por ciento. La comida, en cambio, un treinta y ocho.",
+   "p": {
+    "titulo": "Desde enero de 2021",
+    "sub": "IPC por grupos · INE",
+    "datos": [
+     [
+      "Comida",
+      38
+     ],
+     [
+      "Bares",
+      34
+     ],
+     [
+      "Transp.",
+      32
+     ],
+     [
+      "Ropa",
+      22.6
+     ],
+     [
+      "Comunic.",
+      4
+     ]
+    ],
+    "resaltar": [
+     "Comunic."
+    ],
+    "fmt": "# %",
+    "dec": 0,
+    "escala": 8,
+    "fs": 34,
+    "fsv": 34
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Lo que antes pagabas con cien euros, hoy son ciento treinta y cuatro.",
+   "p": {
+    "intro": "Con 100 € de 2021:",
+    "desde": 100,
+    "hasta": 134,
+    "sufijo": " €",
+    "pie": "lo que pagas hoy en el restaurante",
+    "cara": "o"
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Fíjate: es una media de toda España. Tu bar puede haber subido más, o menos.",
+   "p": {
+    "texto": "Es una [media]"
+   }
+  },
+  {
+   "tipo": "iconos",
+   "voz": "Por cada tres cenas que pagabas antes, hoy pagas casi cuatro.",
+   "p": {
+    "texto": "3 cenas de antes → [casi 4]",
+    "n": 4,
+    "icono": "billete",
+    "cols": 4
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "La cuenta, desglosada: cincuenta euros de entonces, diecisiete de subida, sesenta y siete hoy.",
+   "p": {
+    "titulo": "CENA PARA DOS",
+    "filas": [
+     [
+      "Enero 2021",
+      "50,00 €"
+     ],
+     [
+      "Subida 34 %",
+      "+17,00 €",
+      "rojo"
+     ]
+    ],
+    "total": [
+     "Octubre 2026",
+     "67,00 €"
+    ],
+    "top": 420
+   }
+  },
+  {
+   "tipo": "balanza",
+   "voz": "Y cocinar en casa tampoco te salva: la comida ha subido incluso más.",
+   "p": {
+    "texto": "Cocinar [tampoco] te salva",
+    "izq": {
+     "etiqueta": "comida",
+     "valor": "+38 %",
+     "color": "rojo"
+    },
+    "der": {
+     "etiqueta": "restaurantes",
+     "valor": "+34 %"
+    },
+    "inclina": -6
+   }
+  },
+  {
+   "tipo": "ladron",
+   "voz": "Dicho al revés: con el mismo dinero, en el restaurante compras un veinticinco por ciento menos.",
+   "p": {
+    "texto": "−25 % de cena"
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "Misma mesa, mismo menú. Diecisiete euros más.",
+   "p": {
+    "texto": "Misma mesa. {Mismo menú.} [17 € más]."
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Y qué pasa si este año has tenido dos pagadores? Te lo cuento en el próximo vídeo. Sígueme para no perdértelo.",
+   "p": {
+    "texto": "Próximo: [dos pagadores] y Hacienda"
+   }
+  }
+ ]
+}

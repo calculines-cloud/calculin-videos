@@ -1,0 +1,180 @@
+{
+ "id": "038-baja-un-mes",
+ "titulo_corto": "Un mes de baja cobrando 1.800 €",
+ "fuente": "BOE: LGSS art. 173; Seguridad Social: cuantía de la IT (60 % días 4–20, 75 % desde el 21)",
+ "entrada_ya": true,
+ "escenas": [
+  {
+   "tipo": "cifra",
+   "voz": "Un mes de baja cobrando mil ochocientos euros. Te llegan mil sesenta y dos.",
+   "p": {
+    "intro": "Un mes de baja:",
+    "desde": 1800,
+    "hasta": 1062,
+    "sufijo": " €",
+    "color": "rojo",
+    "pie": "con una base de 1.800 €",
+    "cara": "triste"
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Setecientos treinta y ocho menos. En un solo mes.",
+   "p": {
+    "texto": "−738 €",
+    "sub": "en un solo mes"
+   }
+  },
+  {
+   "tipo": "linea",
+   "voz": "Es una baja por enfermedad común. Y la ley la parte en tres tramos.",
+   "p": {
+    "titulo": "Enfermedad común",
+    "puntos": [
+     "Días 1–3",
+     "Días 4–20",
+     "[Día 21 y más]"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "Los tres primeros días, cero. Del cuarto al veinte, el sesenta por ciento. Y desde el veintiuno, el setenta y cinco.",
+   "p": {
+    "titulo": "30 DÍAS DE BAJA",
+    "filas": [
+     [
+      "Días 1–3",
+      "0 €",
+      "rojo"
+     ],
+     [
+      "Días 4–20 · 60 %",
+      "612 €"
+     ],
+     [
+      "Días 21–30 · 75 %",
+      "450 €"
+     ]
+    ],
+    "total": [
+     "Total",
+     "1.062 €"
+    ],
+    "top": 420
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Sesenta por ciento de qué?",
+   "p": {
+    "texto": "¿El 60 % [de qué]?",
+    "icono": "hucha"
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "De tu base de cotización del mes anterior, entre treinta. Aquí, sesenta euros al día.",
+   "p": {
+    "intro": "1.800 € ÷ 30 =",
+    "hasta": 60,
+    "sufijo": " €/día",
+    "pie": "base reguladora diaria",
+    "cara": "o",
+    "tam": 150
+   }
+  },
+  {
+   "tipo": "barras",
+   "voz": "O sea: cero, treinta y seis y cuarenta y cinco euros al día.",
+   "p": {
+    "titulo": "Cobras al día",
+    "sub": "con 60 € de base diaria",
+    "datos": [
+     [
+      "1–3",
+      0
+     ],
+     [
+      "4–20",
+      36
+     ],
+     [
+      "21+",
+      45
+     ]
+    ],
+    "resaltar": [
+     "1–3"
+    ],
+    "colorRes": "rojo",
+    "fmt": "# €",
+    "dec": 0,
+    "escala": 7,
+    "fs": 40,
+    "fsv": 38
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Fíjate: del día cuatro al quince te paga la empresa. Desde el dieciséis, la Seguridad Social o la mutua.",
+   "p": {
+    "texto": "Hasta el día 15, [la empresa]"
+   }
+  },
+  {
+   "tipo": "comparar",
+   "voz": "Mil ochocientos trabajando. Mil sesenta y dos de baja.",
+   "p": {
+    "a": {
+     "etiqueta": "Trabajando",
+     "valor": "1.800 €",
+     "num": 1800
+    },
+    "b": {
+     "etiqueta": "De baja",
+     "valor": "1.062 €"
+    },
+    "ratio": 0.59,
+    "colorB": "rojo"
+   }
+  },
+  {
+   "tipo": "planta",
+   "voz": "Muchos convenios colectivos completan la diferencia, a veces hasta el cien por cien. Depende del tuyo.",
+   "p": {
+    "texto": "Tu convenio puede [completarlo]"
+   },
+   "enfasis": [
+    "convenios"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Lo que cobras depende de tres cosas: los días de baja, tu base de cotización y tu convenio.",
+   "p": {
+    "items": [
+     "Los días de baja",
+     "Tu base de cotización",
+     "Tu convenio"
+    ],
+    "icono": "hucha"
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "Los tres primeros días, sin un convenio que los cubra, no cobras nada.",
+   "p": {
+    "texto": "Los 3 primeros días, {sin convenio,} [0 €]."
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Y qué pasa con la cena de cincuenta euros de dos mil veintiuno? Te lo cuento en el próximo vídeo. Sígueme para no perdértelo.",
+   "p": {
+    "texto": "Próximo: tu cena de [50 €] de 2021"
+   }
+  }
+ ]
+}
