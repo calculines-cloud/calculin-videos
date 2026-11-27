@@ -317,7 +317,7 @@
   },
   {
    "tipo": "cierre",
-   "voz": "Sígueme y que no te la cuelen. ¿Cuál es la oferta más falsa que has visto?",
+   "voz": "¿Cuál es la oferta más falsa que has visto?",
    "emocion": [
     "determinado",
     "explica"
