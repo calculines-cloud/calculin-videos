@@ -1,0 +1,330 @@
+{
+ "id": "043-falsa-rebaja",
+ "titulo_corto": "Black Friday: la rebaja de 133 € que es de 0 €",
+ "fuente": "Consumo (DSCA) 17-nov-2025 y 26-mar-2026 · CEC 30-mar-2026 · art. 20 Ley 7/1996 (BOE)",
+ "vestuario": "urbano",
+ "estilo": "25d",
+ "escenas": [
+  {
+   "tipo": "ticket",
+   "entrada": "instantanea",
+   "adelanto": 1.6,
+   "voz": "Te anuncian ciento treinta y tres euros de descuento en un portátil…",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "descuento"
+   ],
+   "p": {
+    "titulo": "BLACK FRIDAY",
+    "filas": [
+     [
+      "Antes",
+      "759,99 €"
+     ],
+     [
+      "Ahora",
+      "626,99 €"
+     ]
+    ],
+    "total": [
+     "Descuento",
+     "−133 €"
+    ],
+    "top": 360,
+    "fs": 50
+   },
+   "calculin": {
+    "x": 540,
+    "s": 1.05
+   }
+  },
+  {
+   "tipo": "grande",
+   "transicion": "corte",
+   "voz": "y tu ahorro real es de cero euros.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "cero"
+   ],
+   "p": {
+    "texto": "0 €",
+    "sub": "de ahorro [real]",
+    "color": "rojo",
+    "tam": 220
+   }
+  },
+  {
+   "tipo": "linea",
+   "voz": "Es un caso real que destapó Consumo: el portátil costaba seiscientos veintisiete euros hasta el veinte de noviembre.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "real"
+   ],
+   "p": {
+    "titulo": "Caso real · [Consumo]",
+    "puntos": [
+     "15–20 nov: 626,99 €",
+     "21 nov: ?",
+     "22 nov: ?"
+    ],
+    "dur": 0.6
+   }
+  },
+  {
+   "tipo": "precio",
+   "voz": "El día veintiuno lo suben a setecientos sesenta.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "suben"
+   ],
+   "p": {
+    "titulo": "Lo suben [un día]",
+    "antes": "20 nov",
+    "despues": "21 nov",
+    "desde": 626.99,
+    "hasta": 759.99,
+    "dec": 2,
+    "icono": "carrito"
+   }
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Y al día siguiente, «rebaja»: otra vez seiscientos veintisiete.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "rebaja"
+   ],
+   "p": {
+    "texto": "«REBAJA»",
+    "sub": "al mismo precio de antes: 626,99 €",
+    "color": "rojo",
+    "tam": 150
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Y eso no se puede hacer:",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "no"
+   ],
+   "p": {
+    "texto": "NO SE PUEDE",
+    "sub": "es [ilegal]",
+    "color": "rojo",
+    "tam": 130
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "la ley dice que el precio de antes es el más bajo de los últimos treinta días.",
+   "emocion": [
+    "determinado"
+   ],
+   "enfasis": [
+    "ley"
+   ],
+   "p": {
+    "texto": "Precio «antes» = el [más bajo] de los últimos 30 días",
+    "icono": "carrito",
+    "mano": "",
+    "tam": 76
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "Haz la cuenta: algo que costaba cien euros lo suben a ciento treinta y le ponen un menos treinta por ciento.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "cuenta:"
+   ],
+   "p": {
+    "titulo": "TU CUENTA",
+    "filas": [
+     [
+      "Hace un mes",
+      "100 €"
+     ],
+     [
+      "Lo suben a",
+      "130 €"
+     ],
+     [
+      "Con −30 %",
+      "91 €"
+     ]
+    ],
+    "total": [
+     "Descuento real",
+     "−9 %"
+    ],
+    "top": 360,
+    "fs": 50
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Pagas noventa y uno: el descuento de verdad es un nueve por ciento.",
+   "emocion": [
+    "sorpresa",
+    "rabia"
+   ],
+   "enfasis": [
+    "verdad"
+   ],
+   "p": {
+    "texto": "−9 %",
+    "sub": "y no [−30 %]",
+    "color": "rojo",
+    "tam": 220
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Tú miras el precio de hace un mes antes de comprar?",
+   "emocion": [
+    "duda"
+   ],
+   "p": {
+    "texto": "¿Miras el precio de [hace un mes]?",
+    "tam": 84
+   }
+  },
+  {
+   "tipo": "contador",
+   "voz": "Fíjate: en el último barrido europeo de Black Friday revisaron trescientas catorce tiendas online.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "Fíjate:"
+   ],
+   "p": {
+    "intro": "Tiendas revisadas:",
+    "desde": 0,
+    "hasta": 314,
+    "sufijo": "",
+    "tam": 170,
+    "pie": "Comisión Europea + 25 países",
+    "ejeIni": "",
+    "ejeFin": "",
+    "adelanta": 0.6
+   }
+  },
+  {
+   "tipo": "tarta",
+   "voz": "Tres de cada diez mostraban mal los descuentos.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "mal"
+   ],
+   "p": {
+    "titulo": "[3 de cada 10]",
+    "sub": "mostraban mal el descuento",
+    "seg": [
+     [
+      "mal",
+      30,
+      "rojo",
+      "mal: 30 %"
+     ],
+     [
+      "bien",
+      70,
+      null,
+      "bien: 70 %"
+     ]
+    ],
+    "centro": "30 %"
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y en España, Consumo multó a siete grandes empresas",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "multó"
+   ],
+   "p": {
+    "texto": "Consumo multó a [7 grandes empresas]",
+    "icono": "banco",
+    "mano": "",
+    "tam": 80
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "con casi trescientos cincuenta mil euros entre todas, por falsas rebajas.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "falsas"
+   ],
+   "p": {
+    "texto": "≈350.000 €",
+    "sub": "entre las 7 · por [falsas rebajas]",
+    "color": "rojo",
+    "tam": 150
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "Porque el descuento no se mide desde el precio que te enseñan. Se mide desde el más bajo del último mes.",
+   "emocion": [
+    "determinado"
+   ],
+   "enfasis": [
+    "mide"
+   ],
+   "p": {
+    "texto": "El descuento se mide desde {el más bajo} del último mes. [No desde el que te enseñan.]"
+   }
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Si el «antes» es inventado, la rebaja también.",
+   "emocion": [
+    "rabia"
+   ],
+   "p": {
+    "texto": "INVENTADO",
+    "sub": "el «antes»… y la rebaja también",
+    "color": "rojo",
+    "tam": 140
+   },
+   "enfasis": [
+    "también."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "voz": "Sígueme y que no te la cuelen. ¿Cuál es la oferta más falsa que has visto?",
+   "emocion": [
+    "determinado",
+    "explica"
+   ],
+   "p": {
+    "texto": "¿Cuál es la oferta [más falsa] que has visto?"
+   }
+  }
+ ]
+}
