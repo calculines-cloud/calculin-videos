@@ -1,0 +1,409 @@
+{
+ "id": "044-pension-tarde",
+ "titulo_corto": "Tu pensión sube… con un año de retraso",
+ "fuente": "INE (IPC, serie IPC290750; adelantado nov-2026) · Ley 21/2021, art. 58 LGSS (BOE) · Moncloa 12-dic-2025 · Ministerio de Inclusión 27-nov-2026",
+ "vestuario": "capitan",
+ "escenas": [
+  {
+   "tipo": "ticket",
+   "entrada": "instantanea",
+   "adelanto": 1.6,
+   "voz": "Ciento setenta y dos euros: eso ha perdido este año",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "camino"
+   ],
+   "p": {
+    "titulo": "TU PENSIÓN 2026",
+    "filas": [
+     [
+      "Pensión",
+      "+2,7 %"
+     ],
+     [
+      "Precios",
+      "+3,5 %"
+     ]
+    ],
+    "total": [
+     "Pierdes",
+     "−172 €"
+    ],
+    "top": 360,
+    "fs": 50
+   },
+   "calculin": {
+    "x": 540,
+    "s": 1.05
+   }
+  },
+  {
+   "tipo": "precio",
+   "transicion": "corte",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "pensión"
+   ],
+   "p": {
+    "titulo": "Pensión de [jubilación]",
+    "antes": "2025",
+    "despues": "2026",
+    "desde": 1539.05,
+    "hasta": 1580.6,
+    "dec": 1,
+    "icono": "moneda"
+   },
+   "voz": "una pensión de jubilación de mil quinientos ochenta euros."
+  },
+  {
+   "tipo": "grande",
+   "transicion": "corte",
+   "voz": "Y la subida de enero no te los devuelve.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "devuelve."
+   ],
+   "p": {
+    "texto": "NO VUELVEN",
+    "sub": "los [172 €] de 2026",
+    "color": "rojo",
+    "tam": 150
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "El truco es el reloj: tu pensión sube en enero con los precios del año pasado.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "reloj:"
+   ],
+   "p": {
+    "texto": "Tu pensión sube con los precios [del año pasado]",
+    "icono": "hucha",
+    "mano": "",
+    "tam": 78
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "En 2026 te la subieron un dos coma siete por ciento.",
+   "emocion": [
+    "neutral"
+   ],
+   "enfasis": [
+    "subieron"
+   ],
+   "p": {
+    "texto": "+2,7 %",
+    "sub": "subida de la pensión en [2026]",
+    "color": "azul",
+    "tam": 220
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero este año los precios se han disparado:",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "disparado:"
+   ],
+   "p": {
+    "texto": "Los precios [se disparan]",
+    "icono": "termometro",
+    "mano": "",
+    "tam": 96
+   }
+  },
+  {
+   "tipo": "barras",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "octubre."
+   ],
+   "p": {
+    "titulo": "Precios en 2026",
+    "sub": "IPC, variación anual · INE",
+    "datos": [
+     [
+      "Ene",
+      2.3
+     ],
+     [
+      "Mar",
+      3.4
+     ],
+     [
+      "Jul",
+      3.6
+     ],
+     [
+      "Oct",
+      4.9
+     ]
+    ],
+    "resaltar": [
+     "Oct"
+    ],
+    "fmt": "# %",
+    "dec": 1,
+    "escala": 80,
+    "fs": 42,
+    "fsv": 46
+   },
+   "voz": "del dos coma tres en enero al cuatro coma nueve en octubre."
+  },
+  {
+   "tipo": "grande",
+   "voz": "De media, un tres coma cinco.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "media,"
+   ],
+   "p": {
+    "texto": "+3,5 %",
+    "sub": "precios de media · [0,8 puntos más]",
+    "color": "rojo",
+    "tam": 220
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "Haz la cuenta con mil quinientos ochenta, la pensión media de jubilación:",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "cuenta"
+   ],
+   "p": {
+    "titulo": "TU CUENTA",
+    "filas": [
+     [
+      "Cobras",
+      "1.580,6 €"
+     ],
+     [
+      "Necesitabas",
+      "1.592,9 €"
+     ]
+    ],
+    "total": [
+     "Falta",
+     "−12,3 €/mes"
+    ],
+    "top": 360,
+    "fs": 50
+   }
+  },
+  {
+   "tipo": "grande",
+   "emocion": [
+    "sorpresa",
+    "rabia"
+   ],
+   "enfasis": [
+    "faltan"
+   ],
+   "p": {
+    "texto": "−12,3 €",
+    "sub": "al mes para comprar [lo mismo]",
+    "color": "rojo",
+    "tam": 200
+   },
+   "voz": "para comprar lo mismo que antes, te faltan doce euros al mes."
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Por catorce pagas: ciento setenta y dos euros.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "catorce"
+   ],
+   "p": {
+    "texto": "−172 €",
+    "sub": "en 14 pagas",
+    "color": "rojo",
+    "tam": 200
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y quién te devuelve esa diferencia?",
+   "emocion": [
+    "duda"
+   ],
+   "p": {
+    "texto": "¿Quién te devuelve [la diferencia]?",
+    "tam": 84
+   }
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Fíjate: nadie. La ley no prevé ninguna paga automática que lo compense.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "Fíjate:"
+   ],
+   "p": {
+    "texto": "NADIE",
+    "sub": "la ley no prevé ninguna paga automática",
+    "color": "rojo",
+    "tam": 170
+   }
+  },
+  {
+   "tipo": "grande",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "2027,"
+   ],
+   "voz": "La subida de 2027, un tres coma cinco provisional,",
+   "p": {
+    "texto": "+3,5 %",
+    "sub": "subida 2027 · [provisional]",
+    "color": "azul",
+    "tam": 220
+   }
+  },
+  {
+   "tipo": "comparar",
+   "voz": "te pone al día con los precios de este año…",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "día"
+   ],
+   "p": {
+    "a": {
+     "etiqueta": "subida 2027 (provisional)",
+     "valor": "+3,5 %",
+     "num": 3.5
+    },
+    "b": {
+     "etiqueta": "precios 2026",
+     "valor": "+3,5 %"
+    },
+    "ratio": 1.0,
+    "unidad": " %",
+    "dec": 1,
+    "colorB": "azul"
+   }
+  },
+  {
+   "tipo": "grande",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "perdido."
+   ],
+   "p": {
+    "texto": "−172 €",
+    "sub": "eso [no vuelve]",
+    "color": "rojo",
+    "tam": 200
+   },
+   "voz": "pero no te devuelve lo perdido."
+  },
+  {
+   "tipo": "balanza",
+   "voz": "Y en noviembre los precios ya suben un cuatro coma uno.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "noviembre"
+   ],
+   "p": {
+    "texto": "Y el reloj [vuelve a empezar]",
+    "izq": {
+     "etiqueta": "subida 2027",
+     "valor": "+3,5 %"
+    },
+    "der": {
+     "etiqueta": "precios nov.",
+     "valor": "+4,1 %",
+     "color": "rojo"
+    },
+    "inclina": 10
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Cuando los precios frenan, el retraso te favorece.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "favorece."
+   ],
+   "p": {
+    "texto": "Si los precios frenan, [te favorece]",
+    "icono": "carrito",
+    "mano": "",
+    "tam": 80
+   }
+  },
+  {
+   "tipo": "golpe",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "tú."
+   ],
+   "p": {
+    "texto": "PAGAS TÚ",
+    "sub": "si los precios se disparan",
+    "color": "rojo",
+    "tam": 160
+   },
+   "voz": "Cuando se disparan, como este año, pagas tú."
+  },
+  {
+   "tipo": "cita",
+   "voz": "Tu pensión no persigue a los precios: llega un año tarde. Y lo perdido no vuelve.",
+   "emocion": [
+    "determinado"
+   ],
+   "enfasis": [
+    "tarde."
+   ],
+   "p": {
+    "texto": "Tu pensión llega {un año tarde}. [Y lo perdido no vuelve.]"
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Tú lo notas en la compra?",
+   "emocion": [
+    "determinado",
+    "explica"
+   ],
+   "p": {
+    "texto": "¿Tú lo notas [en la compra]?"
+   }
+  }
+ ]
+}
