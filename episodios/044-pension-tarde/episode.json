@@ -396,7 +396,7 @@
   },
   {
    "tipo": "cierre",
-   "voz": "¿Tú lo notas en la compra?",
+   "voz": "¿Tú lo notas en la compra? Sígueme para más cuentas que no te cuentan.",
    "emocion": [
     "determinado",
     "explica"

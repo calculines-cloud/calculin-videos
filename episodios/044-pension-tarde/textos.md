@@ -16,7 +16,7 @@ Música: Thousand Sunny (Anime Chillhop Lofi Beats) - Panda Beats - No Copyright
 Tu pensión sube en enero con los precios del año pasado 👴 En 2026: +2,7 % de pensión, +3,5 % de precios. Una pensión de 1.580 € pierde unos 172 € este año… y la subida de 2027 no se los devuelve.
 #pensiones #jubilados #ipc #inflacion #dinero #quepasasi
 
-## Comentario fijado
+## Comentario fijado (el vídeo acaba con «¿Tú lo notas en la compra? Sígueme para más cuentas que no te cuentan.»)
 ¿Tú lo notas en la compra? ¿Cuánto te ha subido la pensión este año? 👇
 
 ## Verificación (verificador independiente: 10/10, con 3 correcciones aplicadas)
