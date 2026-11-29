@@ -1,0 +1,340 @@
+{
+ "id": "045-deposito-enero",
+ "titulo_corto": "El 1 de enero tu depósito sube 12 €",
+ "fuente": "Ley 38/1992 art. 50 y RDL 25/2026 (BOE) · AEAT 20-oct-2026 · Ley 37/1992 art. 78 (BOE) · MITECO, precios de carburantes 29-nov-2026",
+ "vestuario": "breaker",
+ "estilo": "25d",
+ "escenas": [
+  {
+   "tipo": "ticket",
+   "entrada": "instantanea",
+   "adelanto": 1.6,
+   "voz": "Doce euros más que en noviembre cada vez que llenes el depósito:",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "noviembre"
+   ],
+   "p": {
+    "titulo": "TU DEPÓSITO · 50 L",
+    "filas": [
+     [
+      "Noviembre",
+      "74,72 €"
+     ],
+     [
+      "Enero",
+      "86,81 €"
+     ]
+    ],
+    "total": [
+     "Pagas",
+     "+12,10 €"
+    ],
+    "top": 360,
+    "fs": 50
+   },
+   "calculin": {
+    "x": 540,
+    "s": 1.05
+   }
+  },
+  {
+   "tipo": "grande",
+   "transicion": "corte",
+   "voz": "eso llega el uno de enero.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "enero."
+   ],
+   "p": {
+    "texto": "1 DE ENERO",
+    "sub": "tu depósito: [+12,10 €]",
+    "color": "rojo",
+    "tam": 150
+   }
+  },
+  {
+   "tipo": "grande",
+   "transicion": "corte",
+   "voz": "Si llenas cada dos semanas, trescientos quince euros más al año.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "trescientos"
+   ],
+   "p": {
+    "texto": "+315 €",
+    "sub": "al año · [un depósito cada 2 semanas]",
+    "color": "rojo",
+    "tam": 220
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "¿Por qué? Porque el impuesto de los carburantes está rebajado… solo hasta fin de año.",
+   "emocion": [
+    "duda",
+    "explica"
+   ],
+   "enfasis": [
+    "rebajado…"
+   ],
+   "p": {
+    "texto": "Impuesto rebajado… [hasta fin de año]",
+    "icono": "termometro",
+    "mano": "",
+    "tam": 80
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "En noviembre, veinte céntimos menos por litro.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "veinte"
+   ],
+   "p": {
+    "texto": "−20 cts",
+    "sub": "de impuesto por litro · [noviembre]",
+    "color": "azul",
+    "tam": 210
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "En diciembre la rebaja puede encoger, y el treinta y uno se acaba, si no se prorroga.",
+   "emocion": [
+    "miedo"
+   ],
+   "enfasis": [
+    "acaba,"
+   ],
+   "p": {
+    "texto": "31 DIC",
+    "sub": "fin de la rebaja · [si no se prorroga]",
+    "color": "rojo",
+    "tam": 200
+   }
+  },
+  {
+   "tipo": "comparar",
+   "voz": "Y el impuesto de la gasolina vuelve al de la ley: de veintisiete a cuarenta y siete céntimos.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "cuarenta"
+   ],
+   "p": {
+    "a": {
+     "etiqueta": "impuesto · noviembre",
+     "valor": "0,27 €",
+     "num": 0.27
+    },
+    "b": {
+     "etiqueta": "impuesto · enero",
+     "valor": "0,47 €"
+    },
+    "ratio": 1.733,
+    "unidad": " €",
+    "dec": 2
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Con el IVA encima, veinticuatro céntimos más por litro.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "veinticuatro"
+   ],
+   "p": {
+    "texto": "+24 cts",
+    "sub": "por litro · [con IVA]",
+    "color": "rojo",
+    "tam": 210
+   }
+  },
+  {
+   "tipo": "precio",
+   "voz": "La gasolina, hoy a uno cuarenta y nueve, con el mismo precio de base pasaría a uno setenta y cuatro.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "setenta"
+   ],
+   "p": {
+    "titulo": "Litro de [gasolina 95]",
+    "antes": "hoy",
+    "despues": "enero",
+    "desde": 1.494,
+    "hasta": 1.736,
+    "dec": 3,
+    "icono": "moneda"
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Y el gasóleo, en enero, a uno noventa y siete: casi dos euros el litro.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "dos"
+   ],
+   "p": {
+    "texto": "1,97 €",
+    "sub": "litro de [gasóleo] en enero",
+    "color": "rojo",
+    "tam": 220
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y sabes cuánto de tu depósito es impuesto?",
+   "emocion": [
+    "duda"
+   ],
+   "p": {
+    "texto": "¿Cuánto de tu depósito [es impuesto]?",
+    "tam": 84
+   }
+  },
+  {
+   "tipo": "barras",
+   "voz": "En enero, de casi ochenta y siete euros, casi treinta y nueve serán impuestos.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "treinta"
+   ],
+   "p": {
+    "titulo": "Tu depósito en [enero]",
+    "sub": "50 l de gasolina 95 · € ",
+    "datos": [
+     [
+      "Sin impuestos",
+      48.1
+     ],
+     [
+      "Impuesto",
+      23.6
+     ],
+     [
+      "IVA",
+      15.1
+     ]
+    ],
+    "resaltar": [
+     "Impuesto",
+     "IVA"
+    ],
+    "colorRes": "rojo",
+    "fmt": "# €",
+    "dec": 1,
+    "escala": 8,
+    "fs": 40,
+    "fsv": 50
+   }
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Fíjate: el IVA no se cobra solo sobre la gasolina. También sobre el impuesto.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "Fíjate:"
+   ],
+   "p": {
+    "texto": "IVA SOBRE IMPUESTO",
+    "sub": "la ley lo mete en la base del IVA",
+    "color": "rojo",
+    "tam": 110
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Casi cinco euros por depósito de impuesto sobre impuesto.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "cinco"
+   ],
+   "p": {
+    "texto": "4,96 €",
+    "sub": "por depósito · [impuesto sobre impuesto]",
+    "color": "rojo",
+    "tam": 220
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "Es como pagar una comisión… por pagar la comisión.",
+   "emocion": [
+    "duda",
+    "rabia"
+   ],
+   "enfasis": [
+    "comisión."
+   ],
+   "p": {
+    "texto": "Comisión por pagar [la comisión]",
+    "icono": "moneda",
+    "mano": "",
+    "tam": 84
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Al año: ciento veintinueve euros, solo por eso.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "veintinueve"
+   ],
+   "p": {
+    "texto": "129 €",
+    "sub": "al año de [IVA sobre el impuesto]",
+    "color": "rojo",
+    "tam": 220
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "La rebaja tenía fecha de caducidad. El impuesto sobre el impuesto, no.",
+   "emocion": [
+    "determinado"
+   ],
+   "enfasis": [
+    "no."
+   ],
+   "p": {
+    "texto": "La rebaja {caduca}. [El impuesto sobre el impuesto, no.]"
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Cuánto te cuesta a ti llenar el depósito?",
+   "emocion": [
+    "determinado",
+    "explica"
+   ],
+   "p": {
+    "texto": "¿Cuánto te cuesta [llenar el depósito]?"
+   }
+  }
+ ]
+}
