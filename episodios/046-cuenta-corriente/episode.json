@@ -1,0 +1,358 @@
+{
+ "id": "046-cuenta-corriente",
+ "titulo_corto": "Tu banco te paga 16 € por 10.000 €",
+ "fuente": "Banco de España, Boletín Estadístico, cuadros 19.4, 19.7 y 19.14 (sep-2026) · BCE, tipos de interés oficiales (16-sep-2026) · RIRPF art. 90.1 (BOE)",
+ "vestuario": "rapero",
+ "escenas": [
+  {
+   "tipo": "ticket",
+   "entrada": "instantanea",
+   "adelanto": 1.6,
+   "voz": "Dieciséis euros al año: eso pagan de media los bancos por diez mil euros.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "euros."
+   ],
+   "p": {
+    "titulo": "TU CUENTA · 10.000 €",
+    "filas": [
+     [
+      "Tipo medio",
+      "0,16 %"
+     ],
+     [
+      "Plazo",
+      "1 año"
+     ]
+    ],
+    "total": [
+     "Te pagan",
+     "16 €"
+    ],
+    "top": 360,
+    "fs": 50
+   },
+   "calculin": {
+    "x": 540,
+    "s": 1.05
+   }
+  },
+  {
+   "tipo": "grande",
+   "transicion": "corte",
+   "voz": "Ese mismo dinero, aparcado en el Banco Central Europeo,",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "Europeo,"
+   ],
+   "p": {
+    "texto": "250 €",
+    "sub": "el mismo dinero · [en el BCE]",
+    "color": "rojo",
+    "tam": 230
+   }
+  },
+  {
+   "tipo": "balanza",
+   "transicion": "corte",
+   "voz": "le rinde al banco doscientos cincuenta.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "doscientos"
+   ],
+   "p": {
+    "texto": "10.000 € · [un año]",
+    "izq": {
+     "etiqueta": "a ti",
+     "valor": "16 €"
+    },
+    "der": {
+     "etiqueta": "al banco (BCE)",
+     "valor": "250 €",
+     "color": "rojo"
+    },
+    "inclina": -14
+   }
+  },
+  {
+   "tipo": "grande",
+   "transicion": "corte",
+   "voz": "Más de quince veces lo que te da a ti.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "quince"
+   ],
+   "p": {
+    "texto": "×15",
+    "sub": "250 € para él · [16 € para ti]",
+    "color": "rojo",
+    "tam": 240
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "La media de las cuentas a la vista: cero coma dieciséis por ciento.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "dieciséis"
+   ],
+   "p": {
+    "intro": "Cuentas a la vista · [media]",
+    "desde": 0,
+    "hasta": 0.16,
+    "dec": 2,
+    "sufijo": " %",
+    "color": "tinta",
+    "pie": "Banco de España · septiembre 2026",
+    "icono": "moneda",
+    "tam": 210,
+    "retardo": 0.2
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Y Hacienda se queda el diecinueve por ciento: te quedan trece.",
+   "emocion": [
+    "tristeza"
+   ],
+   "enfasis": [
+    "trece."
+   ],
+   "p": {
+    "texto": "13 €",
+    "sub": "netos al año · [retención 19 %]",
+    "color": "azul",
+    "tam": 230
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Lo que el banco deja en el Banco Central cobra un dos y medio por ciento.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "medio"
+   ],
+   "p": {
+    "texto": "2,50 %",
+    "sub": "lo que el banco [deja en el BCE]",
+    "color": "rojo",
+    "tam": 220
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "En un año, el Banco Central ha subido medio punto.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "medio"
+   ],
+   "p": {
+    "texto": "+0,50",
+    "sub": "puntos · BCE · [2,00 → 2,50 %]",
+    "color": "rojo",
+    "tam": 220
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y sabes cuánto subió tu cuenta?",
+   "emocion": [
+    "duda"
+   ],
+   "p": {
+    "texto": "¿Y cuánto subió [tu cuenta]?",
+    "tam": 90,
+    "icono": "moneda"
+   }
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Fíjate: una centésima y media.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "Fíjate:"
+   ],
+   "p": {
+    "texto": "+0,015",
+    "sub": "tu cuenta en un año · [de 0,145 a 0,160 %]",
+    "color": "rojo",
+    "tam": 170
+   }
+  },
+  {
+   "tipo": "grande",
+   "transicion": "corte",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "céntimos."
+   ],
+   "p": {
+    "texto": "3–4 cts",
+    "sub": "de cada euro que subió el BCE · [a ti]",
+    "color": "rojo",
+    "tam": 210
+   },
+   "voz": "De cada euro de subida, te llegan tres o cuatro céntimos."
+  },
+  {
+   "tipo": "grande",
+   "voz": "En números rojos, el banco sí se acuerda: cinco coma sesenta y seis por ciento.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "rojos,"
+   ],
+   "p": {
+    "texto": "5,66 %",
+    "sub": "te cobran en [descubierto]",
+    "color": "rojo",
+    "tam": 220
+   }
+  },
+  {
+   "tipo": "comparar",
+   "voz": "Mil euros en rojo: cincuenta y siete al año. A favor: uno sesenta.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "cincuenta",
+    "sesenta."
+   ],
+   "p": {
+    "a": {
+     "etiqueta": "1.000 € a favor",
+     "valor": "1,60 €",
+     "num": 1.6
+    },
+    "b": {
+     "etiqueta": "1.000 € en rojo",
+     "valor": "57 €"
+    },
+    "ratio": 35.4,
+    "unidad": " €",
+    "dec": 0
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Treinta y cinco veces más por cobrarte que por pagarte.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "cobrarte",
+    "pagarte."
+   ],
+   "p": {
+    "texto": "×35",
+    "sub": "cobrarte · [pagarte]",
+    "color": "rojo",
+    "tam": 250
+   }
+  },
+  {
+   "tipo": "cifra",
+   "voz": "Si las cuentas de los hogares cobraran lo del BCE: veintidós mil millones más al año.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "veintidós"
+   ],
+   "p": {
+    "intro": "939.000 M€ · [2,50 vs 0,16 %]",
+    "desde": 0,
+    "hasta": 22000,
+    "dec": 0,
+    "sufijo": " M€",
+    "color": "rojo",
+    "pie": "al año · no es lo que ganan, es el margen",
+    "tam": 170,
+    "retardo": 0.2
+   }
+  },
+  {
+   "tipo": "ticket",
+   "voz": "Tu dinero trabaja todo el año… y el sueldo se lo lleva otro.",
+   "emocion": [
+    "determinado"
+   ],
+   "enfasis": [
+    "otro."
+   ],
+   "p": {
+    "titulo": "LAS CUENTAS QUE NO TE CUENTAN",
+    "filas": [
+     [
+      "Tu cuenta",
+      "0,16 %"
+     ],
+     [
+      "BCE al banco",
+      "2,50 %"
+     ],
+     [
+      "Descubierto",
+      "5,66 %",
+      "rojo"
+     ],
+     [
+      "Subida a ti",
+      "3–4 cts/€"
+     ]
+    ],
+    "total": [
+     "Margen",
+     "22.000 M€"
+    ],
+    "top": 390,
+    "fs": 46,
+    "fsT": 44
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "Ellos cobran a dos y medio. A ti te dan las gracias.",
+   "emocion": [
+    "determinado"
+   ],
+   "enfasis": [
+    "gracias."
+   ],
+   "p": {
+    "texto": "Ellos cobran {a 2,5 %}. [A ti te dan las gracias.]"
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Cuánto te paga a ti tu banco? Sígueme para más cuentas que no te cuentan.",
+   "emocion": [
+    "determinado",
+    "explica"
+   ],
+   "p": {
+    "texto": "¿Cuánto te paga [tu banco]?"
+   }
+  }
+ ]
+}
