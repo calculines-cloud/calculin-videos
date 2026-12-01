@@ -1,0 +1,391 @@
+{
+ "id": "047-luz-triple",
+ "titulo_corto": "La luz, casi al triple con las mismas renovables",
+ "fuente": "Red Eléctrica (REE), apidatos.ree.es: precios del mercado (spot) y PVPC de noviembre 2025 y 2026; estructura de la generación",
+ "vestuario": "urbano",
+ "estilo": "25d",
+ "escenas": [
+  {
+   "tipo": "ticket",
+   "voz": "Diecinueve euros más al mes por la misma luz que hace un año.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "Diecinueve"
+   ],
+   "entrada": "instantanea",
+   "adelanto": 1.6,
+   "calculin": {
+    "x": 540,
+    "s": 1.05
+   },
+   "p": {
+    "titulo": "TU LUZ · PVPC · 250 kWh",
+    "filas": [
+     [
+      "Nov. 2025",
+      "33,87 €"
+     ],
+     [
+      "Nov. 2026",
+      "52,72 €"
+     ]
+    ],
+    "total": [
+     "Pagas",
+     "+18,84 €"
+    ],
+    "top": 360,
+    "fs": 50
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Y en el mercado mayorista, la luz cuesta casi el triple.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "triple."
+   ],
+   "transicion": "corte",
+   "p": {
+    "texto": "×2,9",
+    "sub": "mercado mayorista · [nov. 2025 → nov. 2026]",
+    "color": "rojo",
+    "tam": 250
+   }
+  },
+  {
+   "tipo": "cifra",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "cincuenta"
+   ],
+   "p": {
+    "intro": "Mercado mayorista · [nov. 2025]",
+    "desde": 0,
+    "hasta": 58.65,
+    "dec": 2,
+    "sufijo": " €",
+    "color": "tinta",
+    "pie": "por MWh · Red Eléctrica, media del mes",
+    "icono": "moneda",
+    "tam": 200,
+    "retardo": 0.1
+   },
+   "voz": "Noviembre pasado: cincuenta y ocho euros el megavatio hora."
+  },
+  {
+   "tipo": "comparar",
+   "transicion": "corte",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "ciento"
+   ],
+   "p": {
+    "a": {
+     "etiqueta": "nov. 2025 · €/MWh",
+     "valor": "58,65",
+     "num": 58.65
+    },
+    "b": {
+     "etiqueta": "nov. 2026 · €/MWh",
+     "valor": "167,89"
+    },
+    "ratio": 2.863,
+    "unidad": "",
+    "dec": 0
+   },
+   "voz": "Este: ciento sesenta y ocho."
+  },
+  {
+   "tipo": "grande",
+   "voz": "Una docena de días por encima de doscientos.",
+   "emocion": [
+    "miedo"
+   ],
+   "enfasis": [
+    "doscientos."
+   ],
+   "p": {
+    "texto": "12 DÍAS",
+    "sub": "de media por encima de [200 €/MWh]",
+    "color": "rojo",
+    "tam": 190
+   }
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Será que este año hay menos sol y menos viento?",
+   "emocion": [
+    "duda"
+   ],
+   "p": {
+    "texto": "¿Menos sol [y menos viento]?",
+    "tam": 90
+   }
+  },
+  {
+   "tipo": "barras",
+   "voz": "Pues no. Renovables: cincuenta y siete por ciento hace un año… unos cincuenta y seis este.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "cincuenta"
+   ],
+   "p": {
+    "titulo": "Quién hizo [tu luz]",
+    "sub": "% de la generación · noviembre",
+    "datos": [
+     [
+      "Renov. 25",
+      56.8
+     ],
+     [
+      "Renov. 26",
+      55.6
+     ],
+     [
+      "Gas 25",
+      18.4
+     ],
+     [
+      "Gas 26",
+      18.3
+     ]
+    ],
+    "resaltar": [
+     "Renov. 25",
+     "Renov. 26"
+    ],
+    "colorRes": "verde",
+    "fmt": "# %",
+    "dec": 1,
+    "escala": 7,
+    "fs": 34,
+    "fsv": 44
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Y el gas, igual: un dieciocho por ciento los dos años.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "dieciocho"
+   ],
+   "p": {
+    "texto": "18 %",
+    "sub": "gas · [2025 y 2026]",
+    "color": "azul",
+    "tam": 240
+   }
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Fíjate: las mismas centrales… y el triple de precio.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "Fíjate:"
+   ],
+   "p": {
+    "texto": "MISMA LUZ",
+    "sub": "×3 de precio · [mismas centrales]",
+    "color": "rojo",
+    "tam": 120
+   }
+  },
+  {
+   "tipo": "frase",
+   "voz": "En el mercado, todas cobran lo que pide la última central que hace falta.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "última"
+   ],
+   "p": {
+    "texto": "Todas cobran [lo que pide la última]",
+    "icono": "moneda",
+    "mano": "",
+    "tam": 80
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Y cuando el gas marca el precio, el viento y el sol del mercado cobran a precio de gas.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "gas."
+   ],
+   "transicion": "corte",
+   "p": {
+    "texto": "A PRECIO DE GAS",
+    "sub": "viento y sol · [cuando el gas marca]",
+    "color": "rojo",
+    "tam": 100
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Hubo ratos a cero euros… y picos de más de trescientos.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "trescientos."
+   ],
+   "p": {
+    "texto": "0 → 326 €",
+    "sub": "por MWh · [ratos a cero y un pico de 326]",
+    "color": "rojo",
+    "tam": 170
+   }
+  },
+  {
+   "tipo": "precio",
+   "voz": "En la tarifa regulada, la energía ha pasado de trece y medio a veintiún céntimos de media.",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "veintiún"
+   ],
+   "p": {
+    "titulo": "kWh de [la tarifa regulada]",
+    "antes": "nov. 2025",
+    "despues": "nov. 2026",
+    "desde": 0.1355,
+    "hasta": 0.2109,
+    "dec": 3,
+    "icono": "moneda"
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Un cincuenta y seis por ciento más.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "cincuenta"
+   ],
+   "p": {
+    "texto": "+56 %",
+    "sub": "precio medio de la energía · [PVPC]",
+    "color": "rojo",
+    "tam": 240
+   }
+  },
+  {
+   "tipo": "grande",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "doscientos"
+   ],
+   "p": {
+    "texto": "250 kWh",
+    "sub": "al mes · [precio medio de noviembre]",
+    "color": "azul",
+    "tam": 210
+   },
+   "voz": "Con doscientos cincuenta kilovatios hora al mes:"
+  },
+  {
+   "tipo": "ticket",
+   "emocion": [
+    "determinado"
+   ],
+   "enfasis": [
+    "cincuenta"
+   ],
+   "p": {
+    "titulo": "LAS CUENTAS QUE NO TE CUENTAN",
+    "filas": [
+     [
+      "Mercado",
+      "×2,9"
+     ],
+     [
+      "Renovables",
+      "≈56 %",
+      "verde"
+     ],
+     [
+      "Energía PVPC",
+      "+56 %",
+      "rojo"
+     ],
+     [
+      "250 kWh/mes",
+      "34 → 53 €"
+     ]
+    ],
+    "total": [
+     "Al mes",
+     "+18,84 €"
+    ],
+    "top": 390,
+    "fs": 46,
+    "fsT": 44
+   },
+   "voz": "de treinta y cuatro a cincuenta y tres euros.",
+   "entrada": "instantanea",
+   "adelanto": 2.2
+  },
+  {
+   "tipo": "grande",
+   "voz": "Diecinueve euros más… y eso, antes de impuestos.",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "Diecinueve"
+   ],
+   "p": {
+    "texto": "+19 €",
+    "sub": "al mes · [antes de impuestos]",
+    "color": "rojo",
+    "tam": 240
+   }
+  },
+  {
+   "tipo": "cita",
+   "voz": "El viento no ha subido. El sol no ha subido. Lo que ha subido es tu factura.",
+   "emocion": [
+    "determinado"
+   ],
+   "enfasis": [
+    "factura."
+   ],
+   "p": {
+    "texto": "El sol no ha subido. [Tu factura, sí.]"
+   }
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Cuánto te ha llegado a ti este mes?",
+   "emocion": [
+    "determinado",
+    "explica"
+   ],
+   "p": {
+    "texto": "¿Cuánto te ha llegado [este mes]?"
+   }
+  }
+ ]
+}
