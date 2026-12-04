@@ -1,0 +1,378 @@
+{
+ "id": "048-horas-gratis",
+ "titulo_corto": "Horas extra sin cobrar: 4.500 € al año regalados",
+ "fuente": "INE: EPA tablas 65217 y 65211 (horas extraordinarias, 4T-2025 a 3T-2026), ETCL tablas 6040 y 6057; Estatuto de los Trabajadores arts. 34.9 y 35 (BOE)",
+ "vestuario": "contramaestre",
+ "escenas": [
+  {
+   "tipo": "ticket",
+   "voz": "Cuatro mil quinientos euros al año: eso regalas si haces horas extra sin cobrar.",
+   "emocion": [
+    "rabia"
+   ],
+   "p": {
+    "titulo": "HORAS SIN COBRAR",
+    "filas": [
+     [
+      "A la semana",
+      "6 h"
+     ],
+     [
+      "En un año",
+      "274 h"
+     ]
+    ],
+    "total": [
+     "Regalas",
+     "4.500 €"
+    ],
+    "top": 360,
+    "fs": 50
+   },
+   "enfasis": [
+    "Cuatro"
+   ],
+   "entrada": "instantanea",
+   "adelanto": 1.6,
+   "calculin": {
+    "x": 540,
+    "s": 1.05
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Más de treinta jornadas de trabajo… gratis.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "p": {
+    "texto": "34 DÍAS",
+    "sub": "de trabajo al año · [sin cobrar]",
+    "color": "rojo",
+    "tam": 220
+   },
+   "enfasis": [
+    "treinta"
+   ],
+   "transicion": "corte"
+  },
+  {
+   "tipo": "cifra",
+   "voz": "En España se hacen seis millones y medio de horas extra cada semana.",
+   "emocion": [
+    "explica"
+   ],
+   "p": {
+    "intro": "Horas extra · [cada semana]",
+    "desde": 0,
+    "hasta": 6.5,
+    "dec": 1,
+    "sufijo": " M",
+    "color": "tinta",
+    "pie": "asalariados · EPA (INE)",
+    "icono": "moneda",
+    "tam": 200,
+    "retardo": 0.1
+   },
+   "enfasis": [
+    "seis"
+   ]
+  },
+  {
+   "tipo": "grande",
+   "voz": "Y cuatro de cada diez no se cobran: ni dinero, ni descanso.",
+   "emocion": [
+    "rabia"
+   ],
+   "p": {
+    "texto": "4 DE 10",
+    "sub": "horas extra · [ni dinero ni descanso]",
+    "color": "rojo",
+    "tam": 200
+   },
+   "enfasis": [
+    "cuatro"
+   ],
+   "transicion": "corte"
+  },
+  {
+   "tipo": "barras",
+   "voz": "De media, más de dos millones y medio de horas a la semana.",
+   "emocion": [
+    "explica"
+   ],
+   "p": {
+    "titulo": "Horas extra [a la semana]",
+    "sub": "millones · media 4T-2025 a 3T-2026",
+    "datos": [
+     [
+      "Pagadas",
+      3.83
+     ],
+     [
+      "Sin cobrar",
+      2.65
+     ]
+    ],
+    "fmt": "# M",
+    "dec": 1
+   },
+   "enfasis": [
+    "dos"
+   ]
+  },
+  {
+   "tipo": "grande",
+   "voz": "En una semana cualquiera, las hacen unas cuatrocientas treinta mil personas.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "p": {
+    "texto": "430.000",
+    "sub": "personas · [en una semana cualquiera]",
+    "color": "azul",
+    "tam": 190
+   },
+   "enfasis": [
+    "cuatrocientas"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y cuántas le tocan a cada una?",
+   "emocion": [
+    "duda"
+   ],
+   "p": {
+    "texto": "¿Cuántas [a cada una]?",
+    "tam": 90
+   }
+  },
+  {
+   "tipo": "grande",
+   "voz": "Seis horas de media. Casi una jornada entera, cada semana.",
+   "emocion": [
+    "rabia"
+   ],
+   "p": {
+    "texto": "6 H",
+    "sub": "por semana · [casi una jornada]",
+    "color": "rojo",
+    "tam": 250
+   },
+   "enfasis": [
+    "Seis"
+   ],
+   "transicion": "corte"
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Fíjate: la ley pone un tope de ochenta horas extra al año.",
+   "emocion": [
+    "determinado"
+   ],
+   "p": {
+    "texto": "TOPE: 80 H",
+    "sub": "al año · [Estatuto de los Trabajadores]",
+    "color": "rojo",
+    "tam": 120
+   },
+   "enfasis": [
+    "Fíjate:"
+   ]
+  },
+  {
+   "tipo": "grande",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "Seis"
+   ],
+   "p": {
+    "texto": "6 h × 45",
+    "sub": "semanas de trabajo · [en un año]",
+    "color": "azul",
+    "tam": 180
+   },
+   "voz": "Seis por semana, en un año de trabajo,"
+  },
+  {
+   "tipo": "comparar",
+   "voz": "son doscientas setenta y cuatro. Más del triple.",
+   "emocion": [
+    "rabia"
+   ],
+   "p": {
+    "a": {
+     "etiqueta": "tope legal · h/año",
+     "valor": "80",
+     "num": 80
+    },
+    "b": {
+     "etiqueta": "6 h × 45 semanas",
+     "valor": "274"
+    },
+    "ratio": 3.43,
+    "unidad": " h",
+    "dec": 0
+   },
+   "enfasis": [
+    "doscientas"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y la ley dice: se pagan, como mínimo, a precio de hora normal… o se devuelven en descanso.",
+   "emocion": [
+    "explica"
+   ],
+   "p": {
+    "texto": "Mínimo [a precio de hora normal]",
+    "icono": "moneda",
+    "mano": "",
+    "tam": 80
+   },
+   "enfasis": [
+    "mínimo,"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "voz": "La hora normal, de media: dieciséis euros con cuarenta y tres.",
+   "emocion": [
+    "explica"
+   ],
+   "p": {
+    "intro": "Hora normal · [de media]",
+    "desde": 0,
+    "hasta": 16.43,
+    "dec": 2,
+    "sufijo": " €",
+    "color": "tinta",
+    "pie": "salario ordinario por hora · ETCL (INE)",
+    "icono": "moneda",
+    "tam": 200,
+    "retardo": 0.1
+   },
+   "enfasis": [
+    "dieciséis"
+   ]
+  },
+  {
+   "tipo": "grande",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "Doscientas"
+   ],
+   "p": {
+    "texto": "274 h × 16,43 €",
+    "sub": "[a precio de hora normal]",
+    "color": "azul",
+    "tam": 110
+   },
+   "voz": "Doscientas setenta y cuatro horas por dieciséis cuarenta:"
+  },
+  {
+   "tipo": "grande",
+   "voz": "cuatro mil quinientos euros brutos.",
+   "emocion": [
+    "rabia"
+   ],
+   "p": {
+    "texto": "4.500 €",
+    "sub": "al año · [brutos, a hora normal]",
+    "color": "rojo",
+    "tam": 220
+   },
+   "enfasis": [
+    "cuatro"
+   ],
+   "transicion": "corte"
+  },
+  {
+   "tipo": "grande",
+   "voz": "Entre todos, equivalen a más de dos mil doscientos millones de euros al año.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "p": {
+    "texto": "2.200 M€",
+    "sub": "al año · [a precio de hora normal]",
+    "color": "rojo",
+    "tam": 190
+   },
+   "enfasis": [
+    "dos"
+   ]
+  },
+  {
+   "tipo": "ticket",
+   "voz": "Desde dos mil diecinueve, la empresa tiene que registrar tu jornada cada día.",
+   "emocion": [
+    "determinado"
+   ],
+   "p": {
+    "titulo": "LAS CUENTAS QUE NO TE CUENTAN",
+    "filas": [
+     [
+      "Horas extra/semana",
+      "6,5 M"
+     ],
+     [
+      "Sin cobrar",
+      "41 %",
+      "rojo"
+     ],
+     [
+      "Tope legal",
+      "80 h/año"
+     ],
+     [
+      "Registro de jornada",
+      "cada día",
+      "verde"
+     ]
+    ],
+    "total": [
+     "Tú, al año",
+     "−4.500 €"
+    ],
+    "top": 390,
+    "fs": 46,
+    "fsT": 44
+   },
+   "enfasis": [
+    "diecinueve,"
+   ],
+   "entrada": "instantanea",
+   "adelanto": 2.2
+  },
+  {
+   "tipo": "cita",
+   "voz": "Si no te la pagan, no es una hora extra. Es una hora regalada.",
+   "emocion": [
+    "determinado"
+   ],
+   "p": {
+    "texto": "No es hora extra. [Es hora regalada.]"
+   },
+   "enfasis": [
+    "regalada."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Cuántas regalas tú a la semana? Sígueme para más cuentas que no te cuentan.",
+   "emocion": [
+    "determinado",
+    "explica"
+   ],
+   "p": {
+    "texto": "¿Cuántas regalas [tú]?"
+   }
+  }
+ ]
+}
