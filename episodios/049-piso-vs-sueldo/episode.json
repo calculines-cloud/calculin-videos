@@ -1,0 +1,421 @@
+{
+ "id": "049-piso-vs-sueldo",
+ "titulo_corto": "Tu piso sube 20.920 € en un año; tu sueldo, 1.154 €",
+ "fuente": "MIVAU, valor tasado del m² de vivienda libre (vía Banco de España, Indicadores del mercado de la vivienda); INE ETCL serie ETCL67 (coste salarial por trabajador y mes) e IPV 2T-2026",
+ "vestuario": "navegante",
+ "estilo": "25d",
+ "escenas": [
+  {
+   "tipo": "ticket",
+   "voz": "Veinte mil novecientos euros: eso ha subido en un año",
+   "emocion": [
+    "rabia"
+   ],
+   "p": {
+    "titulo": "UN AÑO · PISO vs SUELDO",
+    "filas": [
+     [
+      "Piso 80 m²",
+      "+20.920 €",
+      "rojo"
+     ],
+     [
+      "Tu sueldo",
+      "+1.154 €"
+     ]
+    ],
+    "total": [
+     "El piso corre",
+     "×18"
+    ],
+    "top": 360,
+    "fs": 50
+   },
+   "enfasis": [
+    "Veinte"
+   ],
+   "entrada": "instantanea",
+   "adelanto": 1.6,
+   "calculin": {
+    "x": 540,
+    "s": 1.05
+   }
+  },
+  {
+   "tipo": "casa",
+   "emocion": [
+    "sorpresa"
+   ],
+   "enfasis": [
+    "ochenta"
+   ],
+   "transicion": "corte",
+   "p": {
+    "texto": "PISO 80 m²",
+    "sub": "[a precio medio tasado]",
+    "desde": 167480,
+    "precio": 188400,
+    "tam": 96
+   },
+   "voz": "un piso medio de ochenta metros."
+  },
+  {
+   "tipo": "grande",
+   "voz": "¿Y tu sueldo? Mil ciento cincuenta euros.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "p": {
+    "texto": "+1.154 €",
+    "sub": "tu sueldo bruto · [en un año]",
+    "color": "azul",
+    "tam": 220
+   },
+   "enfasis": [
+    "Mil"
+   ],
+   "transicion": "corte"
+  },
+  {
+   "tipo": "grande",
+   "voz": "Unas dieciocho veces menos que el ladrillo.",
+   "emocion": [
+    "rabia"
+   ],
+   "p": {
+    "texto": "×18",
+    "sub": "sube más [el piso que tu sueldo]",
+    "color": "rojo",
+    "tam": 260
+   },
+   "enfasis": [
+    "dieciocho"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "voz": "El metro tasado: de dos mil noventa y tres euros",
+   "emocion": [
+    "explica"
+   ],
+   "enfasis": [
+    "noventa"
+   ],
+   "p": {
+    "intro": "m² tasado · [hace un año]",
+    "desde": 0,
+    "hasta": 2093.5,
+    "dec": 0,
+    "sufijo": " €",
+    "color": "tinta",
+    "pie": "vivienda libre · Ministerio de Vivienda",
+    "icono": "moneda",
+    "tam": 190,
+    "retardo": 0.1
+   }
+  },
+  {
+   "tipo": "precio",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "trescientos"
+   ],
+   "p": {
+    "titulo": "m² tasado · [vivienda libre]",
+    "antes": "2T-2025",
+    "despues": "2T-2026",
+    "desde": 2093.5,
+    "hasta": 2355.0,
+    "dec": 0,
+    "icono": "moneda"
+   },
+   "voz": "a dos mil trescientos cincuenta y cinco."
+  },
+  {
+   "tipo": "grande",
+   "voz": "Un doce y medio por ciento en un solo año.",
+   "emocion": [
+    "sorpresa"
+   ],
+   "p": {
+    "texto": "+12,5 %",
+    "sub": "valor tasado · [Ministerio de Vivienda]",
+    "color": "rojo",
+    "tam": 230
+   },
+   "enfasis": [
+    "doce"
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "voz": "El sueldo bruto medio ha subido un cuatro por ciento: noventa y seis euros al mes.",
+   "emocion": [
+    "tristeza"
+   ],
+   "p": {
+    "intro": "Tu sueldo sube · [al mes]",
+    "desde": 0,
+    "hasta": 96.18,
+    "dec": 0,
+    "sufijo": " €",
+    "color": "tinta",
+    "pie": "+4 % · ETCL (INE)",
+    "icono": "moneda",
+    "tam": 200,
+    "retardo": 0.1
+   },
+   "enfasis": [
+    "cuatro"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y eso cuánto es cada día?",
+   "emocion": [
+    "duda"
+   ],
+   "p": {
+    "texto": "¿Cuánto [cada día]?",
+    "tam": 90
+   }
+  },
+  {
+   "tipo": "comparar",
+   "voz": "El piso sube cincuenta y siete euros al día. Tu sueldo, tres.",
+   "emocion": [
+    "rabia"
+   ],
+   "p": {
+    "a": {
+     "etiqueta": "tu sueldo · €/día",
+     "valor": "3",
+     "num": 3.16
+    },
+    "b": {
+     "etiqueta": "el piso · €/día",
+     "valor": "57"
+    },
+    "ratio": 18.1,
+    "unidad": " €",
+    "dec": 0
+   },
+   "enfasis": [
+    "cincuenta"
+   ],
+   "transicion": "corte"
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Fíjate: solo para pagar la subida de un año",
+   "emocion": [
+    "determinado"
+   ],
+   "p": {
+    "texto": "LA SUBIDA",
+    "sub": "de un año · [¿cuánto sueldo cuesta?]",
+    "color": "rojo",
+    "tam": 130
+   },
+   "enfasis": [
+    "Fíjate:"
+   ]
+  },
+  {
+   "tipo": "grande",
+   "emocion": [
+    "rabia"
+   ],
+   "enfasis": [
+    "ocho"
+   ],
+   "transicion": "corte",
+   "p": {
+    "texto": "8 MESES",
+    "sub": "de sueldo bruto · [sin gastar nada]",
+    "color": "rojo",
+    "tam": 220
+   },
+   "voz": "necesitas más de ocho meses de sueldo bruto."
+  },
+  {
+   "tipo": "grande",
+   "voz": "Sin comer, sin pagar la luz, sin gastar un euro.",
+   "emocion": [
+    "tristeza"
+   ],
+   "p": {
+    "texto": "0 € DE GASTOS",
+    "sub": "[ni comida, ni luz, ni nada]",
+    "color": "tinta",
+    "tam": 130
+   },
+   "enfasis": [
+    "euro."
+   ]
+  },
+  {
+   "tipo": "grande",
+   "voz": "Y no es la tasación: en compraventas reales, el INE mide más del doce por ciento.",
+   "emocion": [
+    "explica"
+   ],
+   "p": {
+    "texto": "+12,2 %",
+    "sub": "compraventas · [índice de precios del INE]",
+    "color": "azul",
+    "tam": 230
+   },
+   "enfasis": [
+    "doce"
+   ]
+  },
+  {
+   "tipo": "barras",
+   "voz": "Desde dos mil catorce, el metro cuadrado ha subido un sesenta y uno por ciento.",
+   "emocion": [
+    "explica"
+   ],
+   "p": {
+    "titulo": "2014 → 2026 · [quién corre más]",
+    "sub": "% de subida · segundos trimestres",
+    "datos": [
+     [
+      "Piso m²",
+      61.4
+     ],
+     [
+      "Sueldo",
+      30.2
+     ]
+    ],
+    "resaltar": [
+     "Piso m²"
+    ],
+    "fmt": "+# %",
+    "dec": 0
+   },
+   "enfasis": [
+    "sesenta"
+   ]
+  },
+  {
+   "tipo": "grande",
+   "voz": "El sueldo, la mitad: apenas un treinta por ciento.",
+   "emocion": [
+    "rabia"
+   ],
+   "p": {
+    "texto": "LA MITAD",
+    "sub": "sueldo +30 % · [piso +61 %]",
+    "color": "rojo",
+    "tam": 170
+   },
+   "enfasis": [
+    "mitad:"
+   ],
+   "transicion": "corte"
+  },
+  {
+   "tipo": "grande",
+   "voz": "En dos mil catorce, ese piso costaba cinco años de sueldo bruto.",
+   "emocion": [
+    "explica"
+   ],
+   "p": {
+    "texto": "5 AÑOS",
+    "sub": "de sueldo bruto · [2014]",
+    "color": "azul",
+    "tam": 220
+   },
+   "enfasis": [
+    "cinco"
+   ]
+  },
+  {
+   "tipo": "grande",
+   "voz": "Hoy, más de seis años.",
+   "emocion": [
+    "rabia"
+   ],
+   "p": {
+    "texto": "6,25 AÑOS",
+    "sub": "de sueldo bruto · [2026]",
+    "color": "rojo",
+    "tam": 165
+   },
+   "enfasis": [
+    "seis"
+   ],
+   "transicion": "corte"
+  },
+  {
+   "tipo": "ticket",
+   "voz": "Cada año que pasa, la casa se te aleja… aunque te suban el sueldo.",
+   "emocion": [
+    "determinado"
+   ],
+   "p": {
+    "titulo": "LAS CUENTAS QUE NO TE CUENTAN",
+    "filas": [
+     [
+      "Piso 80 m², 1 año",
+      "+20.920 €",
+      "rojo"
+     ],
+     [
+      "Tu sueldo, 1 año",
+      "+1.154 €",
+      "verde"
+     ],
+     [
+      "Por día",
+      "57 € vs 3 €"
+     ],
+     [
+      "Desde 2014",
+      "+61 % vs +30 %"
+     ]
+    ],
+    "total": [
+     "Para la subida",
+     "8 meses"
+    ],
+    "top": 390,
+    "fs": 46,
+    "fsT": 40
+   },
+   "enfasis": [
+    "aleja…"
+   ],
+   "entrada": "instantanea",
+   "adelanto": 2.2
+  },
+  {
+   "tipo": "cita",
+   "voz": "No es que tú corras poco. Es que tu casa corre dieciocho veces más que tú.",
+   "emocion": [
+    "determinado"
+   ],
+   "p": {
+    "texto": "Tu casa corre [18 veces más que tú.]"
+   },
+   "enfasis": [
+    "dieciocho"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "voz": "¿Cuánto ha subido el piso de tu barrio?",
+   "emocion": [
+    "determinado",
+    "explica"
+   ],
+   "p": {
+    "texto": "¿Cuánto ha subido [tu barrio]?"
+   }
+  }
+ ]
+}
