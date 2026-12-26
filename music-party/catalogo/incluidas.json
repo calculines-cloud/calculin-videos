@@ -1,0 +1,670 @@
+{
+ "version": 1,
+ "canciones": [
+  {
+   "titulo": "Cumpleaños feliz",
+   "artista": "Popular (Hill)",
+   "ano": 1893,
+   "ano_ok": true,
+   "idioma": "es",
+   "etiquetas": [
+    "clasico",
+    "fiesta",
+    "infantil",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/cumpleanos-feliz.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": [
+    {
+     "t": 6.0,
+     "pista": "Cumpleaños feliz, cumpleaños feliz, te deseamos todos…",
+     "solucion": "¡Cumpleaños feliz!"
+    }
+   ]
+  },
+  {
+   "titulo": "Himno de la alegría (9.ª sinfonía)",
+   "artista": "Beethoven",
+   "ano": 1824,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "clasico",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/himno-alegria.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Jingle Bells (Navidad)",
+   "artista": "J. L. Pierpont",
+   "ano": 1857,
+   "ano_ok": true,
+   "idioma": "en",
+   "etiquetas": [
+    "clasico",
+    "infantil",
+    "instrumental",
+    "navidad",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/jingle-bells.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Noche de paz",
+   "artista": "F. X. Gruber",
+   "ano": 1818,
+   "ano_ok": true,
+   "idioma": "es",
+   "etiquetas": [
+    "clasico",
+    "instrumental",
+    "navidad",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/noche-de-paz.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": [
+    {
+     "t": 7.5,
+     "pista": "Noche de paz, noche de amor…",
+     "solucion": "Todo duerme en derredor"
+    }
+   ]
+  },
+  {
+   "titulo": "Martinillo (Frère Jacques)",
+   "artista": "Popular francesa",
+   "ano": null,
+   "ano_ok": false,
+   "idioma": "es",
+   "etiquetas": [
+    "infantil",
+    "instrumental",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/martinillo.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": [
+    {
+     "t": 3.64,
+     "pista": "Martinillo, Martinillo…",
+     "solucion": "¿Dónde está? ¿Dónde está?"
+    }
+   ]
+  },
+  {
+   "titulo": "Estrellita, ¿dónde estás?",
+   "artista": "Popular francesa",
+   "ano": 1761,
+   "ano_ok": true,
+   "idioma": "es",
+   "etiquetas": [
+    "clasico",
+    "infantil",
+    "instrumental",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/estrellita.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": [
+    {
+     "t": 4.0,
+     "pista": "Estrellita, ¿dónde estás?…",
+     "solucion": "Me pregunto qué serás"
+    }
+   ]
+  },
+  {
+   "titulo": "Para Elisa",
+   "artista": "Beethoven",
+   "ano": 1810,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "clasico",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/para-elisa.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "La cucaracha",
+   "artista": "Popular mexicana",
+   "ano": null,
+   "ano_ok": false,
+   "idioma": "es",
+   "etiquetas": [
+    "clasico",
+    "fiesta",
+    "infantil",
+    "instrumental",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/la-cucaracha.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Adeste fideles",
+   "artista": "J. F. Wade",
+   "ano": 1751,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasico",
+    "instrumental",
+    "navidad",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/adeste-fideles.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "We Wish You a Merry Christmas",
+   "artista": "Popular inglesa",
+   "ano": null,
+   "ano_ok": false,
+   "idioma": "en",
+   "etiquetas": [
+    "clasico",
+    "infantil",
+    "instrumental",
+    "navidad",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/we-wish-you.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "El noi de la mare",
+   "artista": "Popular catalana",
+   "ano": null,
+   "ano_ok": false,
+   "idioma": "ca",
+   "etiquetas": [
+    "catalana",
+    "clasico",
+    "instrumental",
+    "navidad",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/el-noi-de-la-mare.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": [
+    {
+     "t": 7.2,
+     "pista": "Què li darem a n'el Noi de la Mare?…",
+     "solucion": "Què li darem que li sàpiga bo?"
+    }
+   ]
+  },
+  {
+   "titulo": "Fum, fum, fum",
+   "artista": "Popular catalana",
+   "ano": null,
+   "ano_ok": false,
+   "idioma": "ca",
+   "etiquetas": [
+    "catalana",
+    "clasico",
+    "instrumental",
+    "navidad",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/fum-fum-fum.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": [
+    {
+     "t": 2.14,
+     "pista": "A vint-i-cinc de desembre…",
+     "solucion": "Fum, fum, fum!"
+    }
+   ]
+  },
+  {
+   "titulo": "Deck the Halls (fa-la-la)",
+   "artista": "Popular galesa",
+   "ano": null,
+   "ano_ok": false,
+   "idioma": "en",
+   "etiquetas": [
+    "instrumental",
+    "navidad",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/deck-the-halls.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "O Tannenbaum (Oh, abeto)",
+   "artista": "Popular alemana",
+   "ano": 1824,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "instrumental",
+    "navidad",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/o-tannenbaum.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Joy to the World",
+   "artista": "L. Mason",
+   "ano": 1839,
+   "ano_ok": true,
+   "idioma": "en",
+   "etiquetas": [
+    "instrumental",
+    "navidad",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/joy-to-the-world.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "El Danubio azul",
+   "artista": "Johann Strauss (hijo)",
+   "ano": 1866,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "clasico",
+    "instrumental",
+    "nochevieja",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/danubio-azul.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "La primavera (Las cuatro estaciones)",
+   "artista": "Vivaldi",
+   "ano": 1725,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "clasico",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/primavera-vivaldi.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Pequeña serenata nocturna",
+   "artista": "Mozart",
+   "ano": 1787,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "clasico",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/pequena-serenata.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Quinta sinfonía (¡ta-ta-ta-chán!)",
+   "artista": "Beethoven",
+   "ano": 1808,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "clasico",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/quinta-sinfonia.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Toreador (Carmen)",
+   "artista": "Bizet",
+   "ano": 1875,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "instrumental",
+    "opera",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/toreador.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "La donna è mobile (Rigoletto)",
+   "artista": "Verdi",
+   "ano": 1851,
+   "ano_ok": true,
+   "idioma": "it",
+   "etiquetas": [
+    "clasica",
+    "clasico",
+    "instrumental",
+    "opera",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/la-donna-e-mobile.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Can-can (Orfeo en los infiernos)",
+   "artista": "Offenbach",
+   "ano": 1858,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "clasico",
+    "fiesta",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/can-can.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Obertura de Guillermo Tell (galope)",
+   "artista": "Rossini",
+   "ano": 1829,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "clasico",
+    "fiesta",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/guillermo-tell.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Auld Lang Syne (la canción de Año Nuevo)",
+   "artista": "Popular escocesa",
+   "ano": 1799,
+   "ano_ok": true,
+   "idioma": "en",
+   "etiquetas": [
+    "clasico",
+    "instrumental",
+    "navidad",
+    "nochevieja",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/auld-lang-syne.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Oh! Susanna",
+   "artista": "S. Foster",
+   "ano": 1848,
+   "ano_ok": true,
+   "idioma": "en",
+   "etiquetas": [
+    "clasico",
+    "infantil",
+    "instrumental",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/oh-susanna.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "When the Saints Go Marching In",
+   "artista": "Espiritual popular",
+   "ano": null,
+   "ano_ok": false,
+   "idioma": "en",
+   "etiquetas": [
+    "clasico",
+    "fiesta",
+    "instrumental",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/when-the-saints.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Greensleeves",
+   "artista": "Popular inglesa",
+   "ano": 1580,
+   "ano_ok": true,
+   "idioma": "en",
+   "etiquetas": [
+    "instrumental",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/greensleeves.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Nana de Brahms",
+   "artista": "Brahms",
+   "ano": 1868,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "clasico",
+    "infantil",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/nana-de-brahms.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "London Bridge Is Falling Down",
+   "artista": "Popular inglesa",
+   "ano": null,
+   "ano_ok": false,
+   "idioma": "en",
+   "etiquetas": [
+    "infantil",
+    "instrumental",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/london-bridge.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "Yankee Doodle",
+   "artista": "Popular estadounidense",
+   "ano": 1755,
+   "ano_ok": true,
+   "idioma": "en",
+   "etiquetas": [
+    "infantil",
+    "instrumental",
+    "sin-internet",
+    "tradicional"
+   ],
+   "fama": 12,
+   "archivo": "incluida/yankee-doodle.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "La mañana (Peer Gynt)",
+   "artista": "Grieg",
+   "ano": 1875,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/la-manana-grieg.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "En la gruta del rey de la montaña",
+   "artista": "Grieg",
+   "ano": 1875,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "clasico",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/gruta-del-rey.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "La Marsellesa",
+   "artista": "Rouget de Lisle",
+   "ano": 1792,
+   "ano_ok": true,
+   "idioma": "fr",
+   "etiquetas": [
+    "clasico",
+    "himno",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/la-marsellesa.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  },
+  {
+   "titulo": "El lago de los cisnes",
+   "artista": "Chaikovski",
+   "ano": 1877,
+   "ano_ok": true,
+   "idioma": "",
+   "etiquetas": [
+    "clasica",
+    "clasico",
+    "instrumental",
+    "sin-internet"
+   ],
+   "fama": 12,
+   "archivo": "incluida/lago-de-los-cisnes.mp3",
+   "inicio": 0,
+   "fuente": "MUSIC PARTY (melodía de dominio público, grabación CC0)",
+   "pausas": []
+  }
+ ]
+}

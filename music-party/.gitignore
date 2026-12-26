@@ -1,0 +1,8 @@
+datos/
+runtime/
+__pycache__/
+*.pyc
+# tu musica se queda en tu ordenador
+musica/*
+!musica/incluida/
+!musica/LEEME.txt
