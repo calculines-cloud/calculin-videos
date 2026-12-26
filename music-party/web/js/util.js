@@ -37,12 +37,15 @@ export function dialogo(html, { botones = [[t('Aceptar'), true]], ancho = '' } =
 export const confirmar = (txt, si = t('Sí')) => dialogo(`<p>${e(txt)}</p>`, { botones: [[t('Cancelar'), false], [si, true]] });
 
 // Vista: HTML + acciones por delegación («data-a»). Repinta entera: sencillo y suficiente.
-let acciones = {}, actual = null;
+let acciones = {}, actual = null, origen = null;
 export function vista(html, acc = {}, clase = '') {
   const m = $('#vista');
-  const foco = document.activeElement?.id && m.contains(document.activeElement) ? document.activeElement.id : null;
+  // Se conserva el foco y lo que esté a medio escribir en otro campo
+  const act = document.activeElement, campo = act?.id && m.contains(act) ? act : null;
+  const valor = campo && campo !== origen && campo.matches('input:not([type=checkbox],[type=range])') ? campo.value : null;
   m.innerHTML = html; m.className = clase; acciones = acc;
-  if (foco) { const f = document.getElementById(foco); if (f) { f.focus(); if (f.setSelectionRange && f.type !== 'number') f.setSelectionRange(f.value.length, f.value.length); } }
+  const f = campo && document.getElementById(campo.id);
+  if (f) { if (valor !== null && valor !== f.value) { f.value = valor; f.addEventListener('blur', () => f.isConnected && f.dispatchEvent(new Event('change', { bubbles: true })), { once: true }); } f.focus(); if (campo !== origen && valor === f.defaultValue) f.select?.(); else if (f.setSelectionRange && f.type !== 'number') f.setSelectionRange(f.value.length, f.value.length); }
 }
 export function arrancarAcciones() {
   // Al pulsar un botón con un campo a medio editar, el navegador lanza «change» entre medias. Si repintáramos ahí,
@@ -51,13 +54,14 @@ export function arrancarAcciones() {
   const hacer = async (b, tipo, ev) => {
     const f = acciones[b.dataset[tipo]];
     if (!f) return;
+    if (tipo === 'c') { origen = b; setTimeout(() => { origen = null; }); }
     try { await f(b, ev); } catch (x) { console.error(x); aviso(x.message, 'mal'); }
   };
   const soltar = () => { const l = pendientes; pendientes = []; l.forEach(([b, tipo, ev]) => hacer(b, tipo, ev)); };
   const lanzar = (ev, tipo) => {
     const b = ev.target.closest(`[data-${tipo}]`);
     const vale = b && $('#vista').contains(b) && !b.disabled;
-    if (tipo === 'c' && vale && pulsado) return pendientes.push([b, tipo, ev]);
+    if (tipo === 'c' && vale) { pendientes.push([b, tipo, ev]); if (!pulsado) setTimeout(soltar); return; }
     if (tipo === 'a') soltar();
     if (vale) hacer(b, tipo, ev);
   };

@@ -1,0 +1,5 @@
+Mete aquí tu música (MP3, FLAC, WAV, M4A, AAC, OGG u OPUS), también en subcarpetas.
+MUSIC PARTY la lee al arrancar y toma título, artista y año de las etiquetas del
+archivo; si no hay, del nombre:  Artista - Título.mp3
+
+La carpeta «incluida» trae 34 melodías populares y clásicas para jugar sin Internet.

@@ -416,6 +416,8 @@ def crear(puerto, datos=None, musica=None):
 def puerto_libre(desde):
     for p in range(desde, desde + 20):
         with socket.socket() as s:
+            if os.name != "nt":
+                s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
             try:
                 s.bind(("127.0.0.1", p))
                 return p
