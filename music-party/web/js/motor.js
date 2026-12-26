@@ -1,7 +1,7 @@
 // Motor de reproducción común a todos los juegos.
 // Fuentes: archivo local (con fundidos), YouTube (reproductor oficial y visible) y modo manual.
 import { fuenteDe } from './logica.js';
-import { api, $, e } from './util.js';
+import { api, $, e, aviso } from './util.js';
 import { t } from './i18n.js';
 
 const ERR_YT = { 2: 'El enlace no es válido', 5: 'El navegador no puede reproducir este vídeo', 100: 'El vídeo ya no existe', 101: 'El vídeo no permite insertarse', 150: 'El vídeo no permite insertarse', 153: 'YouTube no reconoce la página' };
@@ -78,6 +78,17 @@ class Motor extends EventTarget {
         if (pase === this.pase) this._fallo(t('No se puede conectar con YouTube. Revisa Internet o juega con música sin conexión.'), false, true);
       }
     }
+  }
+
+  // YouTube ha respondido pero aún no suena: casi siempre es un anuncio. Se avisa y se espera más.
+  _conAnuncio() {
+    const pase = this.pase, sigue = () => pase === this.pase && this.estado === 'cargando';
+    clearTimeout(this._espera);
+    this._espera = setTimeout(() => {
+      if (!sigue()) return;
+      aviso(t('Si sale un anuncio, pulsa «Omitir» en el vídeo. Si está parado, pulsa ▶ en el vídeo.'));
+      this._espera = setTimeout(() => sigue() && this._fallo(t('YouTube no responde. ¿Hay Internet?'), false, true), 40000);
+    }, 5000);
   }
 
   async _play(pase = this.pase) {
@@ -199,6 +210,7 @@ class Motor extends EventTarget {
             onStateChange: (ev) => {
               if (this.fuente !== 'youtube') return;
               if (ev.data === 1) { if (this.estado === 'fin') this.yt.pauseVideo(); else this._arrancada(); }
+              else if ((ev.data === -1 || ev.data === 3) && this.estado === 'cargando') this._conAnuncio();
               else if (ev.data === 2 && this.estado === 'sonando') this._poner('pausa');
               else if (ev.data === 0 && this.estado !== 'cargando') this._fin();
             },

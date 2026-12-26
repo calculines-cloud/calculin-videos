@@ -6,11 +6,13 @@ MUSIC PARTY se distribuye con licencia **GPL-3.0** (`LICENSE`). Los textos de la
 
 | Proyecto | Licencia | Qué aporta |
 |---|---|---|
-| [benattxurruka/music-bingo-card-generator](https://github.com/benattxurruka/music-bingo-card-generator) | GPL-3.0 | Listas de canciones y planteamiento del bingo |
+| [benattxurruka/music-bingo-card-generator](https://github.com/benattxurruka/music-bingo-card-generator) | GPL-3.0 | Planteamiento del bingo (cartones, partida y comprobación). Es el motivo de que este proyecto sea GPL |
 | [W0nt3x/beatster](https://github.com/W0nt3x/beatster) | MIT | Catálogo; idea de separar las reglas del bingo |
 | [dElBrUk-77/hitster-web](https://github.com/dElBrUk-77/hitster-web) | MIT | Catálogo |
 | [BennoCrafter/TrackStar](https://github.com/BennoCrafter/TrackStar) | MPL-2.0 | Catálogo |
 | [Rudi-Regentonne/hitster-playlists](https://github.com/Rudi-Regentonne/hitster-playlists) | MIT | La mayor parte de los enlaces de YouTube |
+| [andygruber/songseeker-hitster-playlists](https://github.com/andygruber/songseeker-hitster-playlists) | MIT | Más enlaces de YouTube y años para contrastar |
+| [ibotty/hitster-playlists](https://github.com/ibotty/hitster-playlists) | MIT | Años para contrastar |
 | [josago97/EurovisionDataset](https://github.com/josago97/EurovisionDataset) | MIT | Eurovisión |
 | [tinytag](https://github.com/tinytag/tinytag) | MIT | Lectura de etiquetas (`mp/externo/tinytag`) |
 | Bowlby One y Figtree | SIL OFL 1.1 | Tipografías |

@@ -12,7 +12,7 @@ if (parte === 'todo') {   // cada parte en su proceso, de cuatro en cuatro
 const RAIZ = path.join(__dirname, '..'), cap = process.argv[3], tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'mp-')), P = 8850 + (+process.env.MP_N || TODAS.indexOf(parte)) * 21;
 const srv = spawn(process.env.PYTHON || 'python3', ['music_party.py', '--sin-navegador', '--puerto', P, '--datos', tmp], { cwd: RAIZ, stdio: ['ignore', 'pipe', 'inherit'] });
 const YT = `window.__yt={malos:new Set(),puestos:[]};window.YT={Player:class{constructor(n,o){this.o=o;this.t=0;this.v=100;n.textContent='[YouTube]';setInterval(()=>{if(this.s===1)this.t+=.1},100);setTimeout(()=>o.events.onReady({target:this}),20)}
- ev(s){this.s=s;this.o.events.onStateChange({data:s})}loadVideoById(x){this.id=x.videoId;__yt.puestos.push(x.videoId);this.t=x.startSeconds||0;setTimeout(()=>__yt.malos.has(this.id)||__yt.todosMal?this.o.events.onError({data:150}):this.ev(1),40)}
+ ev(s){this.s=s;this.o.events.onStateChange({data:s})}loadVideoById(x){this.id=x.videoId;__yt.puestos.push(x.videoId);this.t=x.startSeconds||0;if(__yt.anuncio)this.ev(-1);setTimeout(()=>__yt.malos.has(this.id)||__yt.todosMal?this.o.events.onError({data:150}):this.ev(1),__yt.anuncio||40)}
  playVideo(){this.ev(1)}pauseVideo(){if(this.s===1)this.ev(2)}stopVideo(){this.s=5}seekTo(t){this.t=t}setVolume(v){this.v=v}getCurrentTime(){return this.t}getDuration(){return 200}}};setTimeout(()=>onYouTubeIframeAPIReady(),5)`;
 let hechas = 0;
 const ok = (x, m) => { assert(x, m); hechas++; };
@@ -116,6 +116,7 @@ const ok = (x, m) => { assert(x, m); hechas++; };
   dequien: async () => {
   await inicio(); await p.click('.j-dequien'); await p.fill('#q-cancion', 'macarena'); await p.click('.halladas button'); await p.click('[data-a=abrir][data-i="1"]'); await p.fill('#q-cancion', 'dancing queen'); await p.click('.halladas button'); await foto('20-dequien-preparar', { fullPage: true });
   await p.click('[data-a=papeletas]'); ok(await pdf('papeletas') === 1, 'papeletas'); await crear(); g = await partida(); await foto('21-dequien'); await p.keyboard.press('Enter'); ok((await p.textContent('.sello')).includes(g.equipos[g.rondas[0].de]), 'dice de quién es');
+  await p.evaluate(() => { __yt.anuncio = 17000; }).catch(() => {}); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(16000); ok((await motor()).estado === 'cargando' && (await p.textContent('#aviso')).includes('Omitir'), 'un anuncio largo no se toma por un fallo'); await suena();
   },
   concurso: async () => {
   await inicio(); await p.click('[data-a=ya]'); await p.waitForSelector('.escenario', { timeout: 9000 }); await foto('22-concurso'); g = await partida(); ok(g.rondas.length === 12, 'concurso corto: 12');

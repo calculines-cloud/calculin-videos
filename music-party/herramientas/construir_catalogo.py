@@ -202,6 +202,14 @@ for k, c in S.items():
                 "etiquetas": sorted(tags), "fama": fama, "youtube": video, "youtube_alt": alt,
                 "fuente": "+".join(sorted(c.fuentes))})
 sal.sort(key=lambda s: (-s["fama"], s["titulo"]))
+# Revisión de enlaces: fuera los que llevan a otra cosa
+rev = json.loads((AQUI / "catalogo" / "enlaces.json").read_text("utf-8"))
+malos = set(rev["malos"])
+sal = [c for c in sal if (c["titulo"], c["artista"]) != ("Europe's Living A Celebration", "Rosa López")]   # la misma que la de Rosa (2002)
+for c in sal:
+    v = [x for x in [rev["buenos"].get(c["titulo"]), c["youtube"], *c["youtube_alt"]] if x and x not in malos]
+    v = list(dict.fromkeys(v))
+    c["youtube"], c["youtube_alt"] = (v[0] if v else None), v[1:]
 (AQUI / "catalogo" / "catalogo_base.json").write_text(
     json.dumps({"version": 1, "canciones": sal}, ensure_ascii=False, separators=(",", ":")).replace('{"titulo"', '\n{"titulo"'), "utf-8")
 print("canciones", len(sal), "| con vídeo", sum(bool(s["youtube"]) for s in sal), "| año contrastado", sum(s["ano_ok"] for s in sal))
