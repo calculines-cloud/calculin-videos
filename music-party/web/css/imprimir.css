@@ -15,6 +15,7 @@ body>*{display:none!important}body>#impresion{display:block!important}
 .t3 .rejilla b{font-size:16pt}.t3 .rejilla .l b{font-size:13pt}.t3 .rejilla .xl b{font-size:11pt}.t5 .rejilla b{font-size:10pt}.t5 .rejilla .l b{font-size:8.5pt}.t5 .rejilla .xl b{font-size:7.5pt}.t5 .rejilla i{font-size:7.5pt}
 .h1 .rejilla b{font-size:17pt}.h1 .rejilla .l b{font-size:14pt}.h1 .rejilla .xl b{font-size:12pt}.h1 .rejilla i{font-size:11pt}
 .h4 .rejilla b{font-size:8.5pt}.h4 .rejilla .l b{font-size:7.5pt}.h4 .rejilla .xl b{font-size:6.5pt}.h4 .rejilla i{font-size:6.5pt}.h4 .rejilla>div{padding:.5mm}.h4 .carton footer{font-size:7pt}
+.h4 .t5 .rejilla i{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.h4 .t5 .rejilla b{line-height:1.05}
 .rejilla .libre{background:#ddd;font-size:22pt}
 .control{display:block}.control h1{font-size:15pt}.control p{font-size:10pt;margin:2mm 0 4mm}.control ol{columns:2;column-gap:8mm}.control li{break-inside:avoid;font-size:9.5pt;padding:.8mm 0;display:flex;gap:2mm;align-items:center}.control li i{width:4mm;height:4mm;border:.3mm solid #000;flex:none}.control small{font-size:8pt}
 .cartas{grid-template:repeat(4,1fr)/repeat(3,1fr);gap:0}.cartas>div{border:.2mm dashed #888;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2mm;text-align:center;padding:4mm;line-height:1.15;overflow:hidden}.frente b{font:400 44pt Bowlby}.dorso b{font:400 30pt Bowlby}.dorso i,.dorso span{font-style:normal;font-size:11pt}.dorso span{font-weight:800}.dorso .xl{font-size:9pt}.cartas small{font-size:8pt}

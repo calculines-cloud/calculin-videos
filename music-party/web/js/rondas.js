@@ -104,7 +104,7 @@ function prepararDeQuien() {
   const pintar = () => vista(`${cabecera(...JUEGOS().dequien)}<div class="prepara">
     <section class="panel"><h2>${t('Las canciones de cada uno')}</h2><p class="nota">${t('Reparte las papeletas, recógelas en secreto y apunta aquí las canciones. Lo ideal son dos o tres por persona.')} ${boton('papeletas', t('Imprimir papeletas'), { clase: 'mini' })}</p>
       ${gente.map((g, i) => `<div class="persona ${i === abierto ? 'abierta' : ''}"><input data-c="nombre" data-i="${i}" id="g-${i}" value="${e(g.nombre)}" maxlength="24" aria-label="${t('Nombre')}">
-        <button class="b mini" data-a="abrir" data-i="${i}">${t('{n} canciones', { n: g.ids.length })} ${i === abierto ? '▾' : '▸'}</button><button class="x" data-a="echar" data-i="${i}" aria-label="${t('Quitar')}" ${gente.length < 3 ? 'disabled' : ''}>×</button>
+        <button class="b mini" data-a="abrir" data-i="${i}">${t('Canciones: {n}', { n: g.ids.length })} ${i === abierto ? '▾' : '▸'}</button><button class="x" data-a="echar" data-i="${i}" aria-label="${t('Quitar')}" ${gente.length < 3 ? 'disabled' : ''}>×</button>
         ${i === abierto ? `<div class="busca"><ul class="elegidas">${g.ids.map((id) => `<li>${e(bib.una(id).titulo)} <i>${e(bib.una(id).artista)}</i> <button class="x" data-a="sacar" data-id="${id}" aria-label="${t('Quitar')}">×</button></li>`).join('')}</ul>
           <input id="q-cancion" data-i="buscar" placeholder="${t('Busca por título o artista…')}" value="${e(q)}"><ul class="halladas">${lista()}</ul></div>` : ''}</div>`).join('')}
       ${boton('otra', '+ ' + t('Añadir persona'))}</section>
