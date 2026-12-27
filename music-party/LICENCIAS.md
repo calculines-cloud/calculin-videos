@@ -14,6 +14,7 @@ MUSIC PARTY se distribuye con licencia **GPL-3.0** (`LICENSE`). Los textos de la
 | [andygruber/songseeker-hitster-playlists](https://github.com/andygruber/songseeker-hitster-playlists) | MIT | Más enlaces de YouTube y años para contrastar |
 | [ibotty/hitster-playlists](https://github.com/ibotty/hitster-playlists) | MIT | Años para contrastar |
 | [josago97/EurovisionDataset](https://github.com/josago97/EurovisionDataset) | MIT | Eurovisión |
+| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache-2.0 | Idea de graduar la respuesta de la interfaz por niveles (skill «game-feel»); código propio, nada copiado |
 | [tinytag](https://github.com/tinytag/tinytag) | MIT | Lectura de etiquetas (`mp/externo/tinytag`) |
 | Bowlby One y Figtree | SIL OFL 1.1 | Tipografías |
 

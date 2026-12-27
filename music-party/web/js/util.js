@@ -99,14 +99,10 @@ export function efecto(tipo, vol = 0.5) {
     if (tipo === 'bien') [523, 659, 784, 1047].forEach((f, i) => nota(f, i * .08, .35));
     if (tipo === 'mal') [220, 185].forEach((f, i) => nota(f, i * .18, .35, 'sawtooth', .16));
     if (tipo === 'tic') nota(1400, 0, .04, 'square', .1);
+    if (tipo === 'punto') [[880, 0], [1175, .06]].forEach(([f, s]) => nota(f, s, .16, 'triangle', .2));
+    if (tipo === 'revela') [392, 587, 784].forEach((f, i) => nota(f, i * .05, .3, 'triangle', .22));
+    if (tipo === 'podio') { [[262, 0], [330, .7]].forEach(([f, s]) => { nota(f, s, .35, 'sawtooth', .12); nota(f / 2, s, .35); }); [[392, 1.5], [523, 1.62], [659, 1.74], [1047, 1.9]].forEach(([f, s]) => { nota(f, s, .6, 'sawtooth', .12); nota(f / 2, s, .6); }); }
     if (tipo === 'fanfarria') [[392, 0], [523, .15], [659, .3], [784, .45], [659, .65], [1047, .8]].forEach(([f, s]) => { nota(f, s, .5, 'sawtooth', .12); nota(f / 2, s, .5, 'triangle', .2); });
   } catch { /* sin sonido de efectos no pasa nada */ }
 }
-export function confeti() {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const d = document.createElement('div');
-  d.className = 'confeti'; d.setAttribute('aria-hidden', 'true');
-  d.innerHTML = Array.from({ length: 90 }, () => `<i style="left:${Math.random() * 100}%;--d:${(Math.random() * .9).toFixed(2)}s;--g:${Math.round(Math.random() * 900 - 450)}deg;--x:${Math.round(Math.random() * 200 - 100)}px;background:var(--c${1 + Math.floor(Math.random() * 5)})"></i>`).join('');
-  document.body.append(d);
-  setTimeout(() => d.remove(), 4500);
-}
+export { confeti, quieto, DURA } from './fx.js';

@@ -1,8 +1,8 @@
-import { bib, ajustes, nueva, guardar, borrarPartida, plato, dejarPlato, boton, mandoPlay, discoHTML, progresoHTML, cartaHTML, errorHTML, seguirMotor, marcarUsada, escoger, motor, vista, entrar, aviso, confirmar, dialogo, e, t, $ } from './partida.js';
+import { bib, ajustes, nueva, guardar, borrarPartida, plato, dejarPlato, boton, mandoPlay, discoHTML, progresoHTML, cartaHTML, errorHTML, seguirMotor, marcarUsada, escoger, responder, motor, vista, entrar, aviso, confirmar, dialogo, e, t, $ } from './partida.js';
 import { crearCartones, evaluarCarton, estimarBingo, barajar, TAM } from './logica.js';
 import { filtroNuevo, panelMusica, accionesMusica, cabecera, opciones, listaSegura, avisoPocas } from './preparar.js';
 import { imprimirBingo, imprimirControl } from './imprimir.js';
-import { efecto, confeti } from './util.js';
+import { efecto } from './util.js';
 import { ir } from './app.js';
 
 export function preparar() {
@@ -62,7 +62,7 @@ export function jugar(p) {
     if (p.i >= p.orden.length - 1) return aviso(t('Ya han sonado todas las canciones.'));
     p.i++; p.revelada = false; marcarUsada(p.orden[p.i]); guardar(p); sonar(cancion());
   };
-  const revelar = () => { if (p.i >= 0) { p.revelada = !p.revelada; guardar(p); pintar(); } };
+  const revelar = () => { if (p.i >= 0) { p.revelada = !p.revelada; if (p.revelada) responder('revela'); guardar(p); pintar(); } };
   // Quién tendría ya premio sin haberlo cantado
   const vigilar = () => premiosActivos.filter((k) => !p.premios.some((x) => x.premio === k)).map((k) => {
     const n = p.cartones.map((c, i) => [i + 1, evaluarCarton(c, T, sonadas(), p.cfg.lineasTodas)[k]]).filter((x) => x[1]).map((x) => x[0]);
@@ -87,7 +87,7 @@ export function jugar(p) {
       p.premios.push({ premio: v.k, carton: num, nombre: v.nombre || t('Cartón {n}', { n: num }), cancion: p.i + 1 });
       p.fiesta = p.premios.length - 1;
       if (v.k === 'bingo') { p.acabada = true; motor.pausar(); }
-      guardar(p); pintar(); confeti(); efecto('fanfarria', ajustes.efectos ? ajustes.volumen : 0);
+      guardar(p); responder('fiesta'); pintar();
       p.fiesta = null;
     });
   }

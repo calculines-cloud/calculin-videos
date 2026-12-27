@@ -1,8 +1,7 @@
-import { bib, ajustes, nueva, guardar, borrarPartida, plato, dejarPlato, boton, mandoPlay, discoHTML, progresoHTML, cartaHTML, errorHTML, seguirMotor, marcarUsada, escoger, sustituta, motor, vista, entrar, aviso, confirmar, e, t, $ } from './partida.js';
+import { bib, ajustes, nueva, guardar, borrarPartida, plato, dejarPlato, boton, mandoPlay, discoHTML, progresoHTML, cartaHTML, errorHTML, seguirMotor, marcarUsada, escoger, sustituta, responder, motor, vista, entrar, aviso, confirmar, e, t, $ } from './partida.js';
 import { huecoCorrecto } from './logica.js';
 import { filtroNuevo, panelMusica, accionesMusica, panelEquipos, accionesEquipos, equiposDe, cabecera, opciones, listaSegura, avisoPocas } from './preparar.js';
 import { imprimirCartas } from './imprimir.js';
-import { efecto, confeti } from './util.js';
 import { ir } from './app.js';
 
 export function preparar() {
@@ -60,8 +59,8 @@ function enPantalla(p) {
     p.bien = huecoCorrecto(anos(eq()), p.hueco, c().ano);
     p.fase = 'visto';
     if (p.bien) eq().cartas.splice(p.hueco, 0, c().id);
-    if (eq().cartas.length >= p.meta) { p.gana = p.turno; p.acabada = true; confeti(); }
-    efecto(p.gana !== null ? 'fanfarria' : p.bien ? 'bien' : 'mal', ajustes.efectos ? ajustes.volumen : 0);
+    if (eq().cartas.length >= p.meta) { p.gana = p.turno; p.acabada = true; }
+    responder(p.gana !== null ? 'fiesta' : p.bien ? 'bien' : 'mal', p.bien ? { equipo: p.turno, mas: 1 } : {});
     pintarYa();
   };
   const siguiente = () => {
@@ -86,6 +85,7 @@ function enPantalla(p) {
     const visto = p.fase === 'visto';
     plato({
       titulo: t('Cronología musical'), ronda: t('Gana quien consiga {n} cartas', { n: p.meta }), escena: escena(), clase: 'c2',
+      marcador: p.equipos.map((x, i) => ({ nombre: x.nombre, puntos: x.cartas.length, turno: i === p.turno })),
       lateral: `<h3>${t('Marcador')}</h3>${p.equipos.map((x, i) => `<div class="fila eq${i % 6} ${i === p.turno ? 'turno' : ''}"><b>${e(x.nombre)}</b><span>${x.cartas.length}</span><small>${t('Fichas')}: ${x.fichas} <button class="b mini" data-a="ficha" data-i="${i}" data-d="-1" ${x.fichas ? '' : 'disabled'} aria-label="${t('Quitar ficha')}">−</button><button class="b mini" data-a="ficha" data-i="${i}" data-d="1" aria-label="${t('Dar ficha')}">+</button></small></div>`).join('')}
         <p class="nota">${t('Quien diga el título y el artista gana una ficha. Con una ficha se puede saltar una canción.')}</p>`,
       mandos: `${errorHTML()}${mandoPlay()}${visto ? boton('sig', t('Siguiente equipo') + ' →', { clase: 'pri grande', tecla: '→', dis: p.gana !== null }) : boton('rev', t('Revelar'), { clase: 'grande', tecla: 'Intro' }) + boton('saltar', t('Saltar (1 ficha)'), { dis: !eq().fichas })}${boton('fin', t('Terminar partida'), { clase: 'mini' })}`,
@@ -122,7 +122,7 @@ function conCartas(p) {
       acciones: {
         poner: () => { const n = +$('#num').value; if (!(n >= 1 && n <= p.mazo.length)) return aviso(t('Escribe un número de carta entre 1 y {n}.', { n: p.mazo.length }), 'mal'); p.carta = n; p.revelada = false; guardar(p); sonar(); pintar(); },
         play: () => (motor.cancion?.id === k.id ? motor.alternar() : sonar()),
-        rev: () => { p.revelada = !p.revelada; guardar(p); pintar(); }, imprimir: () => imprimirCartas(p),
+        rev: () => { p.revelada = !p.revelada; if (p.revelada) responder('revela'); guardar(p); pintar(); }, imprimir: () => imprimirCartas(p),
         reintentar: () => sonar(), amano: () => sonar({ manual: true }), cambiar: () => aviso(t('Esta carta ya está impresa: apartadla y robad otra.')),
         fin: async () => { if (await confirmar(t('¿Terminar y borrar esta partida? Las cartas impresas dejarán de servir.'), t('Terminar'))) { await borrarPartida(p.id); ir('inicio'); } },
       },

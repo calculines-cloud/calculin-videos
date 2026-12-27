@@ -57,9 +57,10 @@ async function inicio() {
 function verAjustes() {
   entrar();
   const casilla = (k, x, n) => `<label class="marca"><input type="checkbox" data-c="c" data-k="${k}" ${ajustes[k] ? 'checked' : ''}> <span>${x}<small>${n}</small></span></label>`;
-  vista(`${cabecera(t('Ajustes'), t('Se guardan solos en este ordenador.'))}<div class="prepara"><section class="panel"><h2>${t('Sonido')}</h2>
+  vista(`${cabecera(t('Ajustes'), t('Se guardan solos en este ordenador.'))}<div class="prepara"><section class="panel"><h2>${t('Sonido y movimiento')}</h2>
     ${casilla('fundido', t('Fundidos suaves'), t('La música local entra y sale poco a poco.'))}
-    ${casilla('efectos', t('Efectos de acierto y fallo'), t('Sonidos cortos del concurso.'))}</section>
+    ${casilla('efectos', t('Efectos de acierto y fallo'), t('Sonidos cortos del concurso.'))}
+    ${casilla('animaciones', t('Animaciones y confeti'), t('Desactívalo si el movimiento molesta a alguien o el ordenador va lento.'))}</section>
     <section class="panel"><h2>${t('Canciones que ya han salido')}</h2><p>${t('{n} canciones han sonado ya. Los juegos intentan no repetirlas.', { n: Object.keys(usadas).length })}</p>${boton('olvidar', t('Empezar de cero'))}</section>
     <section class="panel"><h2>${t('Imprimir material')}</h2><p>${t('Los cartones de bingo y las cartas se imprimen dentro de su partida.')}</p>${boton('hoja', t('Tarjetas A-B-C-D'), { extra: 'data-v="abcd"' })}${boton('hoja', t('Hojas de respuestas'), { extra: 'data-v="respuestas"' })}${boton('hoja', t('Papeletas «¿De quién es?»'), { extra: 'data-v="papeletas"' })}</section>
     <section class="panel"><h2>${t('Teclado')}</h2><p class="atajos"><kbd>${t('Espacio')}</kbd> ${t('poner o parar')} <kbd>Intro</kbd> ${t('revelar')} <kbd>→</kbd> ${t('siguiente')} <kbd>R</kbd> ${t('desde el principio (bingo)')} <kbd>+</kbd> ${t('más tiempo (temazo)')}</p></section></div>`, {

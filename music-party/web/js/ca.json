@@ -20,7 +20,6 @@
 "Borrar": "Esborra",
 "¿Borrar esta partida?": "Vols esborrar aquesta partida?",
 "Se guardan solos en este ordenador.": "Es desa sola en aquest ordinador.",
-"Sonido": "So",
 "Fundidos suaves": "Foses suaus",
 "La música local entra y sale poco a poco.": "La música local entra i surt a poc a poc.",
 "Efectos de acierto y fallo": "Efectes d'encert i d'error",
@@ -424,5 +423,8 @@
 "YouTube no reconoce la página": "YouTube no reconeix la pàgina",
 "YouTube no puede reproducirlo": "YouTube no el pot reproduir",
 "No se puede leer el archivo": "No es pot llegir el fitxer",
-"Si sale un anuncio, pulsa «Omitir» en el vídeo. Si está parado, pulsa ▶ en el vídeo.": "Si surt un anunci, prem «Omet» al vídeo. Si està aturat, prem ▶ al vídeo."
+"Si sale un anuncio, pulsa «Omitir» en el vídeo. Si está parado, pulsa ▶ en el vídeo.": "Si surt un anunci, prem «Omet» al vídeo. Si està aturat, prem ▶ al vídeo.",
+"Sonido y movimiento": "So i moviment",
+"Animaciones y confeti": "Animacions i confeti",
+"Desactívalo si el movimiento molesta a alguien o el ordenador va lento.": "Desactiva-ho si el moviment molesta algú o l'ordinador va lent."
 }

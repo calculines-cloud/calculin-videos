@@ -59,7 +59,7 @@ const ok = (x, m) => { assert(x, m); hechas++; };
   await cantar(1); ok((await p.locator('.veredicto li.no').count()) === 3, 'aún no hay premio'); await p.click('dialog footer button');
   for (let i = 1; i < cuando; i++) await p.keyboard.press('ArrowRight');
   await cantar(1); ok((await p.textContent('.veredicto li.si')).includes(String(cuando)), 'línea en la canción ' + cuando); await foto('03-bingo-comprobar');
-  await p.fill('#ganador', 'Tía Ana'); await p.click('dialog footer .pri'); await p.waitForSelector('.ganador'); await foto('04-bingo-linea');
+  await p.fill('#ganador', 'Tía Ana'); await p.click('dialog footer .pri'); await p.waitForSelector('.ganador'); await foto('04-bingo-linea'); ok(await p.locator('.escenario.fx-fiesta').count() && await p.locator('.confeti').count(), 'la línea se celebra');
   await p.click('[data-a=salir]'); await p.waitForSelector('.seguir'); await foto('05-inicio-seguir'); await p.reload(); await p.click('[data-a=seguir]'); await p.waitForSelector('.premios');
   ok((await p.textContent('.premios')).includes('Tía Ana') && (await p.textContent('.ceja')).includes(String(cuando)), 'la partida se retoma tras recargar');
 
@@ -78,7 +78,8 @@ const ok = (x, m) => { assert(x, m); hechas++; };
   const tapado = await p.evaluate(() => { const r = document.querySelector('#yt').getBoundingClientRect(); return [[.1, .1], [.5, .5], [.9, .9]].some(([x, y]) => !document.elementFromPoint(r.x + r.width * x, r.y + r.height * y)?.closest('#yt')); }); await foto('07b'); ok(!tapado, 'nada tapa el vídeo ' + JSON.stringify(caja));
   await p.keyboard.press('Enter'); ok(!(await p.locator('.sello').count()), 'exige elegir hueco');
   const anoBase = await p.evaluate(async (id) => (await import('/js/partida.js')).bib.una(id).ano, g.equipos[0].cartas[0]);
-  await p.click(`[data-a=hueco][data-v="${m.c.ano >= anoBase ? 1 : 0}"]`); await foto('07-cronologia'); await p.keyboard.press('Enter'); await p.waitForSelector('.acierto'); await foto('08-cronologia-bien');
+  await p.click(`[data-a=hueco][data-v="${m.c.ano >= anoBase ? 1 : 0}"]`); await foto('07-cronologia'); await p.keyboard.press('Enter'); await p.waitForSelector('.acierto'); await p.evaluate(async () => (await import('/js/fx.js')).confeti()); await p.waitForSelector('.confeti');
+  ok(await p.evaluate(() => document.querySelector('.confeti').getBoundingClientRect().right <= document.querySelector('#yt').getBoundingClientRect().left), 'el confeti no cae sobre el vídeo'); await foto('08-cronologia-bien');
   g = await partida(); ok(g.equipos[0].cartas.length === 2, 'gana la carta'); await p.keyboard.press('ArrowRight'); await suena(); ok((await partida()).turno === 1, 'cambia el turno');
   // enlaces que fallan: se prueba el alternativo y, si no hay, se ofrece salida
   await p.evaluate(() => { __yt.todosMal = true; }); await p.click('[data-a=rev]').catch(() => {}); await p.click('[data-a=saltar]'); await p.waitForSelector('.fallo'); await foto('09-fallo');
@@ -91,9 +92,11 @@ const ok = (x, m) => { assert(x, m); hechas++; };
   temazo: async () => {
   await abrir('temazo', 'auto'); await p.fill('#r-n', '3'); await crear(); await p.click('#mando-play'); await suena(); await p.waitForFunction(() => !document.body.classList.contains('suena'), null, { timeout: 4000 });
   m = await motor(); ok(m.estado === 'fin' && m.tr >= 1.9 && m.tr < 2.6, 'fragmento de 2 s: ' + m.tr); await p.click('[data-a=mas]'); await suena(); ok((await motor()).seg === 5, 'pasa a 5 s'); await foto('11-temazo');
-  await p.keyboard.press('Enter'); await p.click('[data-a=logro][data-i="0"][data-k=titulo]'); ok((await p.textContent('.fila.eq0 > span')) === '4', '4 puntos en el segundo intento'); await foto('12-temazo-visto');
+  await p.keyboard.press('Enter'); await p.click('[data-a=logro][data-i="0"][data-k=titulo]'); ok((await p.textContent('.fila.eq0 > span')) === '4', '4 puntos en el segundo intento'); ok((await p.getAttribute('.fila.eq0', 'data-mas')) === '+4' && !(await p.locator('.fx-revela').count()), 'sube el punto sin repetir la animación de revelar'); await foto('12-temazo-visto');
   await p.click('[data-a=logro][data-i="0"][data-k=titulo]'); ok((await p.textContent('.fila.eq0 > span')) === '0', 'se puede deshacer'); await p.click('[data-a=logro][data-i="1"][data-k=artista]');
-  for (let i = 0; i < 2; i++) { await p.keyboard.press('ArrowRight'); await p.keyboard.press('Enter'); } await p.keyboard.press('ArrowRight'); await p.waitForSelector('.podio'); ok((await p.textContent('.podio .p1')).includes('4'), 'podio'); await foto('13-podio');
+  for (let i = 0; i < 2; i++) { await p.keyboard.press('ArrowRight'); await p.keyboard.press('Enter'); } const [tele] = await Promise.all([ctx.waitForEvent('page'), p.click('[data-a=tv]')]); await tele.waitForSelector('.marcador-tv'); ok((await tele.textContent('.marcador-tv')).includes('Equipo verde4'), 'la tele enseña el marcador'); await foto('12b');
+  if (cap) { await tele.setViewportSize({ width: 1920, height: 1080 }); await tele.waitForTimeout(400); await tele.screenshot({ path: path.join(cap, '12c-tele-marcador.png') }); }
+  await p.keyboard.press('ArrowRight'); await p.waitForSelector('.podio'); await tele.waitForSelector('.confeti', { timeout: 3000 }); if (cap) await tele.screenshot({ path: path.join(cap, '13b-tele-podio.png') }); ok(true, 'confeti en la tele'); await tele.close(); await p.waitForTimeout(800); ok((await p.textContent('.podio .p1')).includes('4'), 'podio'); await foto('13-podio');
   },
   trivial: async () => {
   await abrir('trivial', 'auto'); await p.fill('#r-n', '8'); await p.click('[data-a=abcd]'); ok(await pdf('abcd') === 1, 'tarjetas ABCD'); await crear(); await foto('14-trivial'); g = await partida();
@@ -140,6 +143,7 @@ const ok = (x, m) => { assert(x, m); hechas++; };
   general: async () => {
   await inicio(); await p.click('[data-v=prueba]'); await p.click('[data-a=local]'); await suena(); await foto('28-prueba'); await p.click('[data-a=yt]'); await suena(); ok((await motor()).fuente === 'youtube', 'prueba de YouTube');
   await p.click('[data-v=ajustes]'); await foto('29-ajustes', { fullPage: true });
+  await p.uncheck('[data-k=animaciones]'); ok(await p.evaluate(async () => { (await import('/js/fx.js')).confeti(); await new Promise((r) => setTimeout(r, 50)); return !document.querySelector('.confeti'); }), 'sin animaciones no hay confeti'); await p.check('[data-k=animaciones]');
   await p.click('[data-l=ca]'); await p.click('[data-v=inicio]'); await p.waitForSelector('.juegos'); await foto('30-catala');
   for (const [w, h] of [[390, 844], [820, 1180], [1920, 1080]]) { await p.setViewportSize({ width: w, height: h }); await inicio(); for (const j of ['bingo', 'trivial']) { await p.click('.j-' + j); const x = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); ok(x <= 0, `${j} a ${w}px se sale ${x}px`); await p.click('[data-a=inicio]'); await p.waitForSelector('.juegos'); } await foto('31-ancho-' + w, { fullPage: true }); }
   sinRed = true; await p.setViewportSize({ width: 1366, height: 768 }); await abrir('bingo', 'auto'); await p.click('[data-a=crear]'); await p.waitForSelector('dialog'); await p.click('dialog .pri'); await p.waitForSelector('.escenario'); g = await partida(); ok(g.orden.length >= 24, 'sin conexión ofrece jugar con la música local');

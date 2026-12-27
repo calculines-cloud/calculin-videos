@@ -1,9 +1,9 @@
 // Motor común de los juegos por rondas: temazo, trivial, letra, ruleta, año, ¿de quién es? y el Gran concurso.
-import { bib, ajustes, nueva, guardar, borrarPartida, plato, dejarPlato, boton, mandoPlay, discoHTML, progresoHTML, cartaHTML, errorHTML, seguirMotor, marcarUsada, escoger, sustituta, motor, vista, entrar, aviso, confirmar, e, t, $ } from './partida.js';
+import { bib, ajustes, nueva, guardar, borrarPartida, plato, dejarPlato, boton, mandoPlay, discoHTML, progresoHTML, cartaHTML, errorHTML, seguirMotor, marcarUsada, escoger, sustituta, responder, motor, vista, entrar, aviso, confirmar, e, t, $ } from './partida.js';
 import { crearPregunta, puntosDe, podio, barajar, norma, fuenteDe } from './logica.js';
 import { filtroNuevo, panelMusica, accionesMusica, panelEquipos, accionesEquipos, equiposDe, cabecera, opciones, listaSegura, avisoPocas } from './preparar.js';
 import { imprimirHoja } from './imprimir.js';
-import { efecto, confeti } from './util.js';
+import { efecto, quieto } from './util.js';
 import { ir } from './app.js';
 
 const NIVELES = [2, 5, 10, 20, 30];
@@ -164,7 +164,7 @@ export function jugar(p) {
   function revelar() {
     const x = r();
     if (p.tabla || p.final || x.fase !== 'jugar') return;
-    x.fase = 'visto'; son('bien');
+    x.fase = 'visto'; responder('revela');
     if (x.tipo === 'letra' && motor.estado !== 'vacio') { const h = c().pausas[x.k]; if (h) suena({ desde: Math.max(0, h.t - 4), segundos: 14 }); else if (motor.estado === 'pausa') motor.seguir(); }
     else if (motor.estado === 'pausa') motor.seguir();
     else if (!motor.sonando && motor.estado !== 'error') suena({ segundos: 30 });
@@ -178,7 +178,7 @@ export function jugar(p) {
   }
   function avanzar() {
     motor.parar();
-    if (p.i >= p.rondas.length - 1) { p.final = true; p.acabada = true; ya(); if (hayEq) { confeti(); son('fanfarria'); } return; }
+    if (p.i >= p.rondas.length - 1) { p.final = true; p.acabada = true; if (hayEq) responder('podio'); return ya(); }
     const antes = r().tipo;
     p.i++;
     p.tabla = p.juego === 'concurso' && r().tipo !== antes;
@@ -194,7 +194,7 @@ export function jugar(p) {
     x.reto = l[k][0]; x.giro = 360 * 5 - (k * 45 + 22.5); x.fase = 'girando';
     let n = 0; const tic = setInterval(() => (++n > 14 ? clearInterval(tic) : son('tic')), 190);
     pintar();
-    girando = setTimeout(() => { x.fase = 'jugar'; son('bien'); ya(); }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 400 : 4200);
+    girando = setTimeout(() => { x.fase = 'jugar'; responder('bien'); ya(); }, quieto() ? 400 : 4200);
   }
   function cambiar() {
     const evitar = p.rondas.map((x) => x.id);
@@ -259,14 +259,14 @@ export function jugar(p) {
     }
     m += p.final ? '' : boton('fin', t('Terminar partida'), { clase: 'mini' });
     plato({
-      titulo: JUEGOS()[p.juego][0], ronda: p.final ? '' : `${p.i + 1}/${p.rondas.length}`, escena: escena(), lateral, mandos: m, clase: 'g-' + p.juego,
+      titulo: JUEGOS()[p.juego][0], ronda: p.final ? '' : `${p.i + 1}/${p.rondas.length}`, escena: escena(), lateral, marcador: hayEq && !p.final ? p.equipos.map((n, i) => ({ nombre: n, puntos: puntosDe(p.rondas, i), turno: x.tipo === 'ruleta' && enJuego && i === turno() })) : null, mandos: m, clase: 'g-' + p.juego,
       chivato: enJuego && !visto && !['girar', 'girando'].includes(x.fase) ? `${e(k.titulo)} — ${e(k.artista)}${k.ano ? ` (${k.ano})` : ''}${x.q ? ` · ${t('Respuesta')}: ${'ABCD'[x.q.correcta]}` : ''}${x.tipo === 'letra' && x.k >= 0 ? ` · «${e(k.pausas[x.k].solucion)}»` : ''}` : null,
       acciones: {
         play: tocar, mas, rev: revelar, sig: siguiente, saltar: avanzar, girar, cambiar, parar: () => motor.pausar(),
         reintentar: tocar, amano: () => suena({ manual: true }), inicio: () => ir('inicio'),
         logro: (b) => {
           const i = b.dataset.i, a = b.dataset.k, g = x.logros[i] || {};
-          if (g[a]) delete g[a]; else { if (excluye()) for (const z in g) delete g[z]; g[a] = +b.dataset.p; son('bien'); }
+          if (g[a]) delete g[a]; else { if (excluye()) for (const z in g) delete g[z]; g[a] = +b.dataset.p; responder('toque', { equipo: +i, mas: g[a] }); }
           x.logros[i] = g; ya();
         },
         fin: async () => { if (await confirmar(t('¿Terminar y borrar esta partida?'), t('Terminar'))) { await borrarPartida(p.id); ir('inicio'); } },
